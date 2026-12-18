@@ -1,0 +1,12 @@
+﻿l_russian:
+ k_bene_gesserit:0 "Бене Гессерит"
+ k_spacing_guild:0 "Космическая гильдия"
+ k_choam:0 "КООАМ"
+ dynn_dune_bene_gesserit:0 "Бене Гессерит"
+ dynn_dune_spacing_guild:0 "Космическая гильдия"
+ dynn_dune_choam:0 "КООАМ"
+ dune_institution_rank_mother_superior:0 "Мать-настоятельница"
+ dune_institution_rank_guild:0 "Представитель Гильдии"
+ dune_institution_rank_choam:0 "Председатель КООАМ"
+ GAME_OVER_CANNOT_PLAY_DUNE_INSTITUTION:0 "Играть за #EI Великие школы, ордена и объединения#! пока нельзя. В них преемников назначают, а эта механика ещё в разработке."
+ NOT_GAME_OVER_CANNOT_PLAY_DUNE_INSTITUTION:0 "$GAME_OVER_CANNOT_PLAY_DUNE_INSTITUTION$"

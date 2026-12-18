@@ -1,0 +1,9 @@
+﻿l_russian:
+ dune_intro_replay_decision:0 "Повторить введение"
+ dune_intro_replay_decision_desc:0 "Снова открыть приветственное окно и узнать, как устроена Империя, чем она отличается от феодального мира и какие два пути вам открыты."
+ dune_intro_replay_decision_tooltip:0 "Снова открыть введение. Просмотр справки не влияет на игру."
+ dune_intro_replay_decision_confirm:0 "Показать ещё раз"
+ dune_intro_replay_archetype_decision:0 "Кто я? Мои начальные условия"
+ dune_intro_replay_archetype_decision_desc:0 "Узнайте, кто вы, каковы идеалы вашего дома, какие возможности даёт ваше положение и каким миром вы правите."
+ dune_intro_replay_archetype_decision_tooltip:0 "Снова открыть справку о вашей роли. Просмотр справки не влияет на игру."
+ dune_intro_replay_archetype_decision_confirm:0 "Напомнить мне"
