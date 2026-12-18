@@ -10,6 +10,12 @@ ENTRY = re.compile(r'\s*([^\s:#]+):(\d*)\s*"((?:[^"\\]|\\.)*)"\s*(?:#.*)?')
 # Some Workshop entries use unescaped quotes for dialogue.
 SOURCE_DIALOGUE = re.compile(r'\s*([^\s:#]+):(\d*)\s*"(.*)"\s*(?:#.*)?')
 TOKEN = re.compile(r'\$[^$]+\$|@[^\s!]+!|#[\w!]+|\\n|\[[^\]]+\]')
+INFLECTED = re.compile(r"\[Concept\(\s*'([\w.]+)'\s*,\s*'[^'\[\]]+'\s*\)\|E\]")
+
+
+def tokens(text):
+    # A Russian display form must still link to the same concept.
+    return Counter(TOKEN.findall(INFLECTED.sub(r"[\1|E]", text)))
 
 
 def entries(path, strict=False):
@@ -56,9 +62,50 @@ for path in paths:
         old_version, old = english[origin][key]
         if version != old_version or (old and not value.strip()):
             sys.exit(f"{where}: version mismatch or empty value")
-        if Counter(TOKEN.findall(value)) != Counter(TOKEN.findall(old)):
+        if tokens(value) != tokens(old):
             sys.exit(f"{where}: check formatting or substitutions")
         translated.add(key)
 print(f"EN {len(files)} files, RU {len(paths)} files. Keys: {len(translated)}/{len(keys)}")
 if skipped:
     print(f"Unparsed English lines: {len(skipped)}. First: {skipped[0]}")
+
+
+def scripts(folder):
+    return "\n".join(
+        re.sub(r"#.*", "", file.read_text("utf-8-sig"))
+        for file in sorted((source.parents[1] / "common" / folder).rglob("*.txt"))
+    )
+
+
+def check_bookmarks():
+    cards = scripts("bookmarks/bookmarks")
+    houses = scripts("dynasty_houses")
+    titles = set(re.findall(r"(?m)^\s*(bm_\w+)\s*=", cards))
+    required = set(re.findall(r"(?m)^\s*(bm_group_\w+)\s*=", scripts("bookmarks/groups")))
+    for tab in titles:
+        required.update((tab, tab + "_desc"))
+    names = re.findall(r'\bname\s*=\s*"?(bookmark_\w+)', cards)
+    if not names or not titles:
+        sys.exit("No Dune bookmarks found")
+    for name in names:
+        required.update((name, name + "_subheading", name + "_desc"))
+    for field, key in re.findall(r'(?m)^\s*(culture|religion|government|title|dynasty_house)\s*=\s*"?(\w+)', cards):
+        if field == "dynasty_house":
+            match = re.search(r'(?m)^\s*' + re.escape(key) + r'\s*=\s*\{[^}]*?\bname\s*=\s*"?(\w+)', houses)
+            if not match:
+                sys.exit(f"Unknown dynasty house: {key}")
+            required.add(match[1])
+        else:
+            required.add(key)
+            if field == "government":
+                required.add(key + "_with_icon")
+            elif field == "religion":
+                required.add(key + "_adj")
+    missing = required - translated
+    if missing:
+        sys.exit("Missing bookmark keys: " + ", ".join(sorted(missing)))
+    print(f"Bookmarks: {len(names)} characters, {len(required)} keys checked")
+
+
+if __name__ == "__main__":
+    check_bookmarks()

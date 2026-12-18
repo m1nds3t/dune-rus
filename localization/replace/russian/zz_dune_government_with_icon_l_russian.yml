@@ -1,2 +1,13 @@
 ﻿l_russian:
+ dune_great_house_government_with_icon:0 "$dune_great_house_government$"
+ dune_minor_house_government_with_icon:0 "$dune_minor_house_government$"
+ dune_exile_government_with_icon:0 "$dune_exile_government$"
+ dune_imperial_government_with_icon:0 "$dune_imperial_government$"
+ dune_imperial_feudal_government_with_icon:0 "$dune_imperial_feudal_government$"
+ dune_imperial_governor_government_with_icon:0 "$dune_imperial_governor_government$"
+ dune_imperial_governor_feudal_government_with_icon:0 "$dune_imperial_governor_feudal_government$"
+ dune_sisterhood_government_with_icon:0 "$dune_sisterhood_government$"
+ dune_tleilaxu_government_with_icon:0 "$dune_tleilaxu_government$"
+ dune_school_government_with_icon:0 "$dune_school_government$"
+ dune_mercantile_government_with_icon:0 "$dune_mercantile_government$"
  dune_fremen_sietch_government_with_icon:0 "$dune_fremen_sietch_government$"
