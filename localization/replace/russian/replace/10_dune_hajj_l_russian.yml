@@ -1,0 +1,4 @@
+﻿l_russian:
+ doctrine_pilgrimage_mandatory_name:0 "Хадж"
+ mandatory_pilgrimage_name:0 "Хадж"
+ doctrine_pilgrimage_mandatory_desc:0 "Все [ROOT.Faith.GetAdherentNamePlural] обязаны при первой возможности совершить хадж — паломничество через пески к святым местам Дюны. Пренебречь этим священным долгом значит отвергнуть и божество, чьё имя [ROOT.Faith.HighGodName], и путь пустыни."

@@ -72,3 +72,5 @@
  d_silverado_iii:0 "Люструм"
  d_silverado_iv:0 "Кандорим"
  d_silverado_v:0 "Аурумель"
+ k_region_mercantile_belt:0 "Торговый пояс"
+ k_region_mercantile_belt_adj:0 "Торгов"

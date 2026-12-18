@@ -1,0 +1,8 @@
+﻿l_russian:
+ dune_observance_rites_decision:0 "Священные обряды"
+ dune_observance_rites_decision_desc:0 "Дом чтит обычаи предков. Каждому обряду отведено своё время, и за один раз можно совершить лишь один. Выберите, какой именно."
+ dune_observance_rites_decision_tooltip:0 "Совершить один из обрядов дома. Доступно раз в пять лет."
+ dune_observance_rites_decision_confirm:0 "Совершить обряд"
+ dune_observance_rites_decision.second_step:0 "Выбрать обряд"
+ dune_rite_consecrate_cd_tt:0 "За последние десять лет престолонаследие не освящали"
+ dune_rite_harmonize_cd_tt:0 "За последние десять лет ни один местный обряд не согласовывали с имперским уставом"
