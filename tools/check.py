@@ -75,7 +75,12 @@ for path in paths:
         old_version, old = english[origin][key]
         if version != old_version or (old and not value.strip()):
             sys.exit(f"{where}: version mismatch or empty value")
-        if tokens(value) != tokens(old) + tokens(decorations.get(key, "")):
+        # Vanilla Russian CK3 uses this marker for mercenary company articles.
+        expected = decorations.get(key, "")
+        if (key.startswith("mercenary_company_dune_") and key.endswith("_article")
+                and old.strip() == "the" and value == "$POSSESSIVE_SPECIAL$"):
+            expected = value
+        if tokens(value) != tokens(old) + tokens(expected):
             sys.exit(f"{where}: check formatting or substitutions")
         translated.add(key)
 missing_ui = (required_ui | ui_refs) - extra_keys
