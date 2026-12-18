@@ -1,0 +1,9 @@
+﻿l_russian:
+ councillor_spouse:0 "Консорт"
+ councillor_spouse_possessive:0 "Консорта"
+ task_court_politics:0 "Плести придворные интриги"
+ task_court_politics_modifier:0 "Консорт плетёт придворные интриги"
+ task_court_intrigue:0 "Придворные слухи"
+ task_court_intrigue_modifier:0 "Консорт собирает слухи"
+ task_patronage:0 "Оказывать покровительство"
+ task_patronage_modifier:0 "Консорт оказывает покровительство"
