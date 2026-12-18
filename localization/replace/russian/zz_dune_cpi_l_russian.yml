@@ -1,0 +1,7 @@
+﻿l_russian:
+ dune_cpi_open_decision:0 "Проверить индекс цен КООАМ"
+ dune_cpi_open_decision_desc:0 "Каждый год КООАМ сопоставляет спрос и предложение в Империи и рассчитывает индекс цен для каждого обычного товара."
+ dune_cpi_open_decision_tooltip:0 "Открыть индекс цен КООАМ."
+ dune_cpi_open_decision_confirm:0 "Открыть индекс"
+ dune_cpi.0001.t:0 "Индекс цен КООАМ"
+ dune_cpi.0001.a:0 "Закрыть"
