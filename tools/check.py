@@ -9,7 +9,8 @@ DEFAULT = Path(r"C:\SteamLibrary\steamapps\workshop\content\1158310\3803513625")
 ENTRY = re.compile(r'\s*([^\s:#]+):(\d*)\s*"((?:[^"\\]|\\.)*)"\s*(?:#.*)?')
 # Some Workshop entries use unescaped quotes for dialogue.
 SOURCE_DIALOGUE = re.compile(r'\s*([^\s:#]+):(\d*)\s*"(.*)"\s*(?:#.*)?')
-TOKEN = re.compile(r'\$[^$]+\$|@[^\s!]+!|#[\w!]+|\\n|\[[^\]]+\]')
+# A closing tag can immediately precede text, e.g. "#!Blades".
+TOKEN = re.compile(r'\$[^$]+\$|@[^\s!]+!|#!|#\w+|\\n|\[[^\]]+\]')
 INFLECTED = re.compile(r"\[Concept\(\s*'([\w.]+)'\s*,\s*'[^'\[\]]+'\s*\)\|E\]")
 
 
