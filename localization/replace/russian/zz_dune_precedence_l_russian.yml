@@ -1,0 +1,10 @@
+﻿l_russian:
+ dune_prec_rank_desc:0 "Ранг по патенту"
+ dune_prec_secure_desc:0 "Патент действителен"
+ dune_prec_contested_desc:0 "Патент оспаривается"
+ dune_prec_suspended_desc:0 "Действие патента приостановлено"
+ dune_prec_grade_seniority_desc:0 "Старшинство в нынешнем ранге"
+ dune_prec_recognition_seniority_desc:0 "Непрерывное признание"
+ dune_prec_office_chair_desc:0 "Председательствует в Высшем совете"
+ dune_prec_office_arbiter_desc:0 "Занимает место маршала"
+ dune_prec_office_keeper_desc:0 "Занимает место хранителя хартий"

@@ -1,5 +1,5 @@
 ﻿l_russian:
- DUNE_WOA_SEIZURE_CB_NAME:0 "Захват фьефа"
+ DUNE_WOA_SEIZURE_CB_NAME:0 "Захват феода"
  dune_declare_woa:0 "Объявить Войну Ассасинов"
  dune_woa_declare_title:0 "Война Ассасинов"
  dune_launch_operation:0 "Начать операцию"
