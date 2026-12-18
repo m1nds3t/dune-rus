@@ -1,3 +1,10 @@
 ﻿l_russian:
+ dune_res_pundi_rice:0 "Поля риса пунди"
+ dune_res_ixian_tech:0 "Иксианские мануфактуры"
+ dune_res_richese_microtech:0 "Микролитейные заводы Ричеза"
+ dune_res_ecazi_artisanry:0 "Изделия мастеров Эказа"
+ dune_res_salusan_forge:0 "Оружейная кузница Салусы"
+ dune_res_industrial_metals:0 "Стратегические металлы"
+ dune_res_whale_fur:0 "Китовый мех Ланкивейла"
  game_concept_dune_strategic_resource:0 "Стратегический ресурс"
  game_concept_dune_strategic_resource_desc:0 "Особый товар или промысел, который придаёт планете ценность сверх её уровня развития. При смене владельца ресурс [Concept('dune_fief', 'феода')|E] остаётся на планете. За такие богатства, как рис пунди Каладана, запретные производства Икса или оружейные кузницы Салусы Секундус, стоит побороться. Особняком стоит [Concept('dune_spice', 'пряность')|E]. Её даёт лишь Арракис."
