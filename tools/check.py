@@ -4,11 +4,11 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
-DEFAULT = Path(r"C:\SteamLibrary\steamapps\workshop\content\1158310\3803513625")
-ENTRY = re.compile(r'\s*([^\s:#]+):(\d*)\s*"((?:[^"\\]|\\.)*)"\s*(?:#.*)?')
-# Some Workshop entries use unescaped quotes for dialogue.
-SOURCE_DIALOGUE = re.compile(r'\s*([^\s:#]+):(\d*)\s*"(.*)"\s*(?:#.*)?')
+if __package__:
+    from .loc_reader import DEFAULT, ROOT, entries, skipped
+else:
+    from loc_reader import DEFAULT, ROOT, entries, skipped
+
 # A closing tag can immediately precede text, e.g. "#!Blades".
 TOKEN = re.compile(r'\$[^$]+\$|@[^\s!]+!|#!|#\w+|\\n|\[[^\]]+\]')
 INFLECTED = re.compile(r"\[Concept\(\s*'([\w.]+)'\s*,\s*'[^'\[\]]+'\s*\)\|E\]")
@@ -19,26 +19,21 @@ def tokens(text):
     return Counter(TOKEN.findall(INFLECTED.sub(r"[\1|E]", text)))
 
 
-def entries(path, strict=False):
-    raw = path.read_bytes()
-    lines = raw.decode("utf-8-sig").splitlines()
-    if strict and (not raw.startswith(b"\xef\xbb\xbf") or lines[:1] != ["l_russian:"]):
-        sys.exit(f"{path}: expected UTF-8 BOM and l_russian:")
-    for n, line in enumerate(lines, 1):
-        if not line.strip() or line.lstrip().startswith("#") or line.strip() in ("l_english:", "l_russian:"):
-            continue
-        match = ENTRY.fullmatch(line)
-        if not strict and not match:
-            match = SOURCE_DIALOGUE.fullmatch(line)
-        if not match:
-            if strict:
-                sys.exit(f"{path}:{n}: invalid line")
-            skipped.append((path, n))
-            continue
-        yield n, *match.groups()
+# Only these custom tooltips add native CK3 formatting to plain English.
+decorations = {
+    "dune_om7.0001.a.tt": "[stress_i] #N #! [stress|E]",
+    "dune_om7.0001.b.tt": "[GetModifier('dune_om7_voices_heard').GetNameWithTooltip] [learning_i] #P #! [intrigue_i] #P #!",
+    "dune_om7.0001.c.tt": "[GetModifier('dune_om7_guided').GetNameWithTooltip] [stress_i] #P #!",
+    "dune_om7a.0001.a.tt": "#P #!",
+    "dune_om7a.0001.b.tt": "#P #!",
+    "dune_om7a.0001.c.tt": "[stress_i] #P #! [stress|E]",
+}
+for skill in ("diplomacy", "martial", "stewardship", "intrigue", "learning"):
+    decorations[f"dune_om7a.0002.{skill}.tt"] = (
+        f"[GetModifier('dune_om7a_counsel_{skill}').GetNameWithTooltip] [{skill}_i] #P #!"
+    )
 
 
-skipped = []
 source = (Path(sys.argv[1]) if len(sys.argv) > 1 else DEFAULT) / "localization/english"
 files = sorted(source.rglob("*.yml"))
 if not files:
@@ -49,10 +44,27 @@ for path in files:
 keys = {k for group in english.values() for k in group}
 target = ROOT / "localization/replace/russian"
 translated = set()
+supplement = target / "dune_ru_interface_l_russian.yml"
+extra_keys = set()
+required_ui = set("""
+guild_collective_noun sietch_fremen_collective_noun arrakeen_fremen_collective_noun
+deep_desert_fremen_collective_noun Iqrami pam_saint_title_noun_plural_other
+ADVENTURER VASSAL_TOOLTIP CV_REALM_TYPE_HOF FAITH_VIEW_SUB_WINDOW_SAINTS_HEADER TRADE_MARKET_NAME
+""".split())
+ui_refs = set()
 paths = sorted(target.rglob("*.yml"))
 if not paths:
     sys.exit("No Russian files")
 for path in paths:
+    if path == supplement:
+        for n, key, version, value in entries(path, True):
+            if (key in keys or key in extra_keys or not value.strip() or
+                    (key not in required_ui and not key.startswith("dune_ru_")) or
+                    value.count("[") != value.count("]") or version != "0"):
+                sys.exit(f"{path}:{n} {key}: invalid Russian supplement")
+            extra_keys.add(key)
+            ui_refs.update(re.findall(r"\bdune_ru_\w+", value))
+        continue
     origin = path.relative_to(target).with_name(path.name.replace("_l_russian.", "_l_english."))
     if origin not in english:
         sys.exit(f"No source file for {path}")
@@ -63,10 +75,15 @@ for path in paths:
         old_version, old = english[origin][key]
         if version != old_version or (old and not value.strip()):
             sys.exit(f"{where}: version mismatch or empty value")
-        if tokens(value) != tokens(old):
+        if tokens(value) != tokens(old) + tokens(decorations.get(key, "")):
             sys.exit(f"{where}: check formatting or substitutions")
         translated.add(key)
+missing_ui = (required_ui | ui_refs) - extra_keys
+if missing_ui:
+    sys.exit("Missing Russian UI keys: " + ", ".join(sorted(missing_ui)))
 print(f"EN {len(files)} files, RU {len(paths)} files. Keys: {len(translated)}/{len(keys)}")
+if extra_keys:
+    print(f"Additional Russian UI keys: {len(extra_keys)}")
 if skipped:
     print(f"Unparsed English lines: {len(skipped)}. First: {skipped[0]}")
 
