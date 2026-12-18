@@ -1,0 +1,11 @@
+﻿l_russian:
+ ce1_heroic_legacy_track_name:0 "Легенды дома"
+ ce1_legitimacy_legacy_track_name:0 "Право править"
+ ce1_legitimacy_legacy_4_name:0 "Императорский мандат"
+ ce1_legitimacy_legacy_5_name:0 "По праву крови"
+ ep2_activities_legacy_5_name:0 "Великий созыв"
+ ep3_administrative_legacy_4_name:0 "Вечный престол"
+ ep3_administrative_legacy_5_name:0 "Разделяй и властвуй"
+ ep3_administrative_legacy_track_desc:0 "Пусть влияние дома [GetPlayer.GetDynasty.GetBaseNameNoTooltip] затмит влияние всех прочих домов Империи."
+ fp2_urbanism_legacy_2_name:0 "Гражданское воспитание"
+ fp2_urbanism_legacy_track_desc:0 "Великие города воплощают изысканный вкус своих создателей и привлекают знать со всей Империи."
