@@ -1,0 +1,7 @@
+﻿l_russian:
+ dune_desert_panel.0001.t:0 "Волнения в пустыне"
+ dune_desert_panel.0001.a:0 "Довольно. Пусть возвращаются в дозор."
+ dune_desert_panel.0001.siege_governor:0 "А что с осадой? Принесите книгу учёта резиденции."
+ dune_desert_panel.0001.siege_emperor:0 "А что с осадой? Принесите досье Арракиса."
+ dune_desert_panel.0001.siege_naib:0 "А что с восстанием? О чём говорит вода?"
+ dune_desert_panel_debug_decision_confirm:0 "Далее."

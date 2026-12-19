@@ -4,6 +4,7 @@
  arrakeen_fremen_collective_noun:0 "Арракинск"
  deep_desert_fremen_collective_noun:0 "Глубинно-пустынн"
  Iqrami:0 "Икрами"
+ hold_court.0021.t:0 "[Select_CString(ObjectsEqual(GetGovernment('dune_fremen_sietch_government').GetName, GetPlayer.GetGovernment.GetName), 'Заседание совета сиетча окончено', 'Заседание совета дома окончено')]"
  pam_saint_title_noun_plural_other:0 "Почтенные предки"
  ADVENTURER:0 "#L [ROOT.Char.Custom('GetGovernmentIcon')]Странники#! с [Concept('camp', 'лагерем')|E][AddTextIf(Not(StringIsEmpty(ROOT.Char.Custom('GetAdventurerType'))), Concatenate(' · ', ROOT.Char.Custom('GetAdventurerType')))]"
  dune_ru_vassal_default:0 "#L [Character.GetGovernment.GetAdjective]$government_adj_end_iy$$dune_ru_masc_end$#! [Concept('vassal', 'вассал')|E]"

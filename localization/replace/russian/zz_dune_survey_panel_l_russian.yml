@@ -2,3 +2,8 @@
  dune_svp_mo_1:0 "Порицание"
  dune_svp_mo_5:0 "Признание"
  dune_svp_mo_8:0 "Принудительные меры"
+ dune_svp_role_emperor:0 "Падишах-Император"
+ dune_svp_mo_3:0 "Санкция"
+ dune_svp_role_chair:0 "Председатель Ландсраада"
+ dune_svp_role_marshal:0 "Маршал Ландсраада"
+ dune_svp_role_keeper:0 "Хранитель хартий"

@@ -2,3 +2,6 @@
  dune_lgup_standing_act_kanly:0 "Объявить канли"
  dune_lgup_standing_act_wergild:0 "Предложить виру"
  dune_lgup_standing_act_woa:0 "Война Ассасинов"
+ dune_lgup_standing_chip_great:0 "Великие дома"
+ dune_lgup_standing_rank_great:0 "Великий дом"
+ dune_lgup_standing_rank_minor:0 "Малый дом"

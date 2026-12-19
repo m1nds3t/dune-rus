@@ -1,2 +1,7 @@
 ﻿l_russian:
  dune_fc_row_throne:0 "Золотой Львиный трон"
+ dune_fc_row_lhc:0 "Высший совет Ландсраада"
+ dune_fc_office_lhc_chair:0 "Председатель Ландсраада"
+ dune_fc_office_lhc_marshal:0 "Маршал Ландсраада"
+ dune_fc_office_lhc_keeper:0 "Хранитель хартий"
+ dune_fc_office_choam:0 "Место в правлении КООАМ"
