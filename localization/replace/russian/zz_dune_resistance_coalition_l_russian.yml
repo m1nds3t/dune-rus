@@ -1,2 +1,10 @@
 ﻿l_russian:
  dune_withdraw_resistance_decision:0 "Отозвать из сопротивления пустыни"
+ dune_join_resistance:0 "Послать копейщиков в поход"
+ dune_resistance_coalition_joined_toast:0 "Вступление в сопротивление пустыни"
+ dune_resistance_coalition_left_toast:0 "Отзыв из сопротивления пустыни"
+ dune_withdraw_resistance_decision_tooltip:0 "Отозвать сиетч и вернуть предводителю долю натиска, внесённую сиетчем"
+ dune_withdraw_resistance_decision_confirm:0 "Отозвать своих людей"
+ dune_join_resistance_desc:0 "Попросить о помощи сиетч, которым правит [ROOT.Char.GetTitledFirstName]. Пусть копейщики поддержат поход. Его ведёт [ROOT.Char.GetName]. Противник — [ROOT.Char.MakeScope.GetVariable('dune_resistance_active').GetName]. Второй фронт открывают по доброй воле и так же вольны его закрыть."
+ dune_join_resistance_reqs:0 "Вы должны быть старшим наибом обитаемого сиетча. Вам не должны бросать вызов. Воды должно хватать хотя бы на поддержание жизни. Вы не должны возглавлять другой поход или участвовать в нём."
+ dune_withdraw_resistance_decision_desc:0 "Отозвать своих людей из похода, к которому вы присоединились. Вклад вашего сиетча в натиск будет вычтен. Второй фронт закроется, и вы вновь будете отвечать только перед своим сиетчем. Вы не присягали предводителю. Тогда вы сами решили встать рядом с ним, а теперь решили иначе."

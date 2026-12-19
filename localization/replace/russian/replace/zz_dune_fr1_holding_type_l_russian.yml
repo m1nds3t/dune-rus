@@ -1,0 +1,5 @@
+﻿l_russian:
+ MY_REALM_WINDOW_HOLDING_NAME:9 "#high [HoldingItem.GetBarony.GetNameNoTierNoTooltip]#! — [Holding.GetProvince.Custom('DuneFr1HoldingType')]"
+ TITLE_VIEW_BUILDING_TYPE:9 "Тип постройки: [Holding.GetProvince.Custom('DuneFr1HoldingType')]"
+ YOUR_HOLDING_TEXT:9 "[HOLDING.GetProvince.Custom('DuneFr1HoldingTypeConcept')] (ваше [holding|E])"
+ ECONOMY_MAP_TOOLTIP_ENTRY:9 "\n[HOLDING.GetProvince.Custom('DuneFr1HoldingType')] «[HOLDING.GetNameNoTooltip]»: @gold_icon![HOLDING.GetIncome|+=1] в месяц"

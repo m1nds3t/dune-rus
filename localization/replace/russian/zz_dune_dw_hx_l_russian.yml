@@ -1,0 +1,8 @@
+﻿l_russian:
+ dune_dw_hx_toast_ref_nofield:0 "Это поле пряности больше не найти."
+ dune_dw_hx_toast_ref_field_gone:0 "Это поле пряности закрылось или истощилось."
+ dune_dw_hx_toast_ref_nodest:0 "Космопорт Арракина не может принять конвой."
+ dune_dw_hx_toast_ref_noleader:0 "Сейчас ни один наиб фрименов не может напасть на конвой. Попробуйте позже."
+ dune_dw_hx_toast_closed_landed:0 "Ваш конвой с поля «[dw_hx_nfield.GetName]» доставил пряность в космопорт Арракина."
+ dune_dw_hx_toast_closed_forfeit:0 "Фримены разбили ваш конвой с поля «[dw_hx_nfield.GetName]». Груз потерян."
+ dune_dw_hx_tt_leader:0 "Есть свободный наиб фрименов, готовый оспорить право конвоя на добычу."

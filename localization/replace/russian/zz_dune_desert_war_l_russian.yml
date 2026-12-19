@@ -1,3 +1,7 @@
 ﻿l_russian:
  dune_cb_desert_war:0 "Война в пустыне"
  DUNE_CB_DESERT_WAR_CB_NAME:0 "Война в пустыне"
+ dune_cb_desert_war_desc:0 "Налётчики наиба нападают на караван добывающей компании, гружённый пряностью. По окончании столкновения владения не переходят из рук в руки."
+ DUNE_CB_DESERT_WAR_WAR_NAME:0 "Место столкновения — [DEFENDER.MakeScope.Var('dune_dw_field').Title.GetBaseNameNoTier]"
+ dune_desert_war_cb_end_desc:0 "Спор об урожае пряности решён. Владения остаются у прежних хозяев."
+ dune_dw_not_at_war_tt:0 "Не ведёт войну (войны в пустыне за урожай пряности не учитываются)"
