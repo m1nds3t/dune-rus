@@ -16,3 +16,7 @@
  dune_is_machine_faith_name:0 "Вера в Машину"
  name_list_blade:0 "Клинки"
  name_list_scholars:0 "Учёные"
+ dune_fremen_water_of_life_decision_confirm:0 "Испить Воды Творца"
+ dune_sandworm_rite_decision_confirm:0 "Оседлать Создателя"
+ dune_fremen_hostility_doctrine_name:0 "Твердыня пустыни"
+ name_list_fremen:0 "Фримены"

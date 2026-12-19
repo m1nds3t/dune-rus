@@ -1,0 +1,7 @@
+﻿l_russian:
+ dune_fld_open_decision:0 "ОТЛАДКА — A2, открыть поля пряности сейчас"
+ dune_fld_open_decision_effect:0 "Образование полей пряности запускается однократно в фоновом режиме."
+ dune_fld_read_decision:0 "ОТЛАДКА — A2, проверить поля пряности"
+ dune_fld_read_decision_tooltip:0 "Посмотреть действующие поля пряности и данные учёта."
+ dune_fld_read_decision_effect:0 "Список полей пряности появится в окне события."
+ dune_fld_ev.0002.t:0 "Поля пряности (фоновый расчёт)"
