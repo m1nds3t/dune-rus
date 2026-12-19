@@ -1,0 +1,9 @@
+﻿l_russian:
+ dune_eco_steward_refusal_modifier: "Экологический завет. Отказ в заверении"
+ dune_eco_steward_disruption_modifier: "Экологический завет. Перебои в добыче"
+ dune_eco_steward_reviewed_modifier: "Экологический завет. Проверка КООАМ"
+ dune_eco_steward_protected_zone_modifier: "Экологический завет. Охранная зона"
+ dune_eco_ai_responded_cooldown: "Требования завета выполнены"
+ dune_eco_steward_test_decision: "ОТЛАДКА — обострить экологический спор"
+ dune_eco_steward_test_decision_desc: "Поднять требования по охране природы Арракиса до порога перебоев и запустить расчёт. Проверьте переход от предупреждения к отказу и перебоям, модификаторы кризиса у правителя Арракиса и последствия проверки КООАМ и Императора."
+ dune_eco_steward_test_decision_tooltip: "Для разработчиков и наблюдателей. Резко усилить требования по охране природы."
