@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/dune-rus.png" width="300" alt="Dune — The Known Universe. Обложка русского перевода">
+  <img src="docs/dune-ru.png" width="300" alt="Dune — The Known Universe. Обложка русского перевода">
 </p>
 
 <h1 align="center">Русский перевод для Crusader Kings III</h1>
