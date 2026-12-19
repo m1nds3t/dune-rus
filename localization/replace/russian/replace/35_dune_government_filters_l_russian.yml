@@ -1,2 +1,7 @@
 ﻿l_russian:
  dune_sisterhood_government_filter_option:0 "Сестринство"
+ dune_great_house_government_filter_option:0 "Великий дом"
+ dune_minor_house_government_filter_option:0 "Малый дом"
+ dune_exile_government_filter_option:0 "Дом в изгнании"
+ dune_imperial_governor_government_filter_option:0 "Имперский наместник"
+ dune_school_government_filter_option:0 "Великая школа"

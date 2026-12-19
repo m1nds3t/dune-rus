@@ -1,3 +1,5 @@
 ﻿l_russian:
  decision_group_type_dune_landsraad: "Ландсраад"
  decision_group_type_dune_bg: "Сестринство"
+ decision_group_type_dune_house: "Дела дома"
+ decision_group_type_dune_arrakis: "Арракис"

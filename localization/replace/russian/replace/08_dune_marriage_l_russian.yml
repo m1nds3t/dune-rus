@@ -1,0 +1,4 @@
+﻿l_russian:
+ make_concubine_interaction:0 "Связать наложницу клятвой"
+ demand_concubine_interaction:0 "Потребовать наложницу, связанную клятвой"
+ dismiss_concubine_interaction:0 "Освободить наложницу от клятвы"

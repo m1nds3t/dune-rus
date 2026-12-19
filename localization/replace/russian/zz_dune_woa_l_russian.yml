@@ -5,3 +5,4 @@
  dune_launch_operation:0 "Начать операцию"
  dune_launch_covert_operation:0 "Начать тайную операцию"
  dune_offer_wergild:0 "Предложить виру"
+ dune_woa_readout_ok:0 "Принято к сведению."

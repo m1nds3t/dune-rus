@@ -4,3 +4,4 @@
  dune_lscup_record_mix_censure:0 "Порицание"
  dune_lscup_record_mix_recognize:0 "Признание"
  dune_lscup_record_mix_enforce:0 "Принудительные меры"
+ dune_lscup_record_mix_sanction:0 "Санкция"

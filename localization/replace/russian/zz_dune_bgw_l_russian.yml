@@ -1,0 +1,7 @@
+﻿l_russian:
+ dune_bgw_debug_decision_confirm:0 "Запустить"
+ dune_bgw_c3c_req_decision_confirm:0 "Запустить"
+ dune_bgw_c3c_auth_decision_confirm:0 "Запустить"
+ dune_bgw.0911.a:0 "Закрыть"
+ dune_bgw_c3c_card_decision_confirm:0 "Запустить"
+ dune_bgw_request_interaction:0 "Попросить Сестринство установить наблюдение"
