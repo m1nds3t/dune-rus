@@ -1,3 +1,6 @@
 ﻿l_russian:
  dune_chr_debug_knife_ending_0903_confirm:0 "Применить"
  dune_chr_debug_knife_ending_0910_confirm:0 "Применить"
+ dune_chr_debug_knife_ending_0910:0 "ОТЛАДКА: финал хроники о ноже — Наиб, который ушёл (0910)"
+ dune_chr_debug_knife_ending_0903_tooltip:0 "Инструмент разработчика и наблюдателя для отладки хроник. На обычную игру не влияет."
+ dune_chr_debug_knife_ending_0910_tooltip:0 "Инструмент разработчика и наблюдателя для отладки хроник. На обычную игру не влияет."
