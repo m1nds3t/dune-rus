@@ -1,2 +1,6 @@
 ﻿l_russian:
  laamp_base_5021_contract_scheme_action:0 "Гвардейцы"
+ laamp_base_5021_contract:0 "[GetPlayer.Custom('DuneTc5c5021Name')]"
+ laamp_base_5021_contract_scheme_desc_general:0 "$laamp_base_5021_contract_scheme_desc$"
+ laamp_base_5021_contract_scheme_desc_success:0 "$laamp_contract_scheme_desc_success_boilerplate$"
+ laamp_base_5021_desc_title:0 "[GetPlayer.Custom('DuneTc5c5021Salutation')]"

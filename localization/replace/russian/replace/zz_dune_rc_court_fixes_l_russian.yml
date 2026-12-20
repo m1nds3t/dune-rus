@@ -1,0 +1,3 @@
+﻿l_russian:
+ ROYAL_COURT_NAME:1 "[Character.Custom('dune_court_name_prefix')] [Character.GetPrimaryTitle.GetDefinitiveNameNoTooltip]"
+ hold_court.0001.desc:0 "[GetPlayer.Custom('dune_court_intro_a')] [ROOT.Var('num_petitioners').GetValue|V0] [GetPlayer.Custom('dune_court_intro_b')]"

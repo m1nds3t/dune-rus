@@ -1,0 +1,10 @@
+﻿l_russian:
+ laamp_base_1021_contract:0 "$laamp_base_1021_contract_scheme$"
+ laamp_base_1031_contract:0 "$laamp_base_1031_contract_scheme$"
+ laamp_base_5011_contract:0 "$laamp_base_5011_contract_scheme$"
+ laamp_base_1021_contract_scheme_desc_general:0 "$laamp_base_1021_contract_scheme_desc$"
+ laamp_base_1021_contract_scheme_desc_success:0 "$laamp_contract_scheme_desc_success_boilerplate$"
+ laamp_base_1031_contract_scheme_desc_general:0 "$laamp_base_1031_contract_scheme_desc$"
+ laamp_base_1031_contract_scheme_desc_success:0 "$laamp_contract_scheme_desc_success_boilerplate$"
+ laamp_base_5011_contract_scheme_desc_general:0 "$laamp_base_5011_contract_scheme_desc$"
+ laamp_base_5011_contract_scheme_desc_success:0 "$laamp_contract_scheme_desc_success_boilerplate$"

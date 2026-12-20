@@ -1,2 +1,7 @@
 ﻿l_russian:
  reveal_as_witch_interaction:0 "Раскрыть принадлежность к Сестринству"
+ child_witch_conversion_critical_failure_effect.liege.desc:0 "[child.GetFirstNameNoTooltip] раскрывает тайну сестры-наставницы"
+ witch.2003.message:0 "Сестра открывает мне [owner.GetHerselfHimself]"
+ witch.2005.toast: "Тайна сестры раскрыта"
+ reveal_as_witch_interaction_desc:0 "Поведайте о своей преданности божеству [actor.GetFaith.WitchGodName] той, кто, как и вы, носит звание «[GetTrait('Sister').GetName( GetNullCharacter )]»"
+ witch.3001.desc:0 "Настал час обряда «$activity_witch_ritual$», который проводит Сестринство дома [host.GetHouse.GetBaseNameNoTooltip]. Приглашаю вас в ночь полнолуния воздать почести божеству [ROOT.Char.GetFaith.WitchGodName]. Вместе мы воспоём [ROOT.Char.GetFaith.WitchGodHerHis|U] имя и проникнем в [ROOT.Char.GetFaith.WitchGodHerHis|U] сокровенные тайны!"

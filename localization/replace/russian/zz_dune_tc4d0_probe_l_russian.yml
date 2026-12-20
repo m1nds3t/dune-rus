@@ -1,3 +1,9 @@
 ﻿l_russian:
  dune_debug_tc4d0_inspire_decision_confirm:0 "Выполнить"
  dune_debug_tc4d0_hurry_decision_confirm:0 "Выполнить"
+ dune_debug_tc4d0_inspire_decision_title:0 "ОТЛАДКА: TC4D0 — вдохновить придворного"
+ dune_debug_tc4d0_inspire_decision_desc:0 "ПРОВЕРКА. У одного взрослого придворного без земель и без вдохновения появляется замысел создать оружие. Оплатите работу сами через обычное взаимодействие с придворным."
+ dune_debug_tc4d0_inspire_decision_tooltip:0 "Дарует придворному вдохновение, которое вы можете поддержать."
+ dune_debug_tc4d0_hurry_decision_title:0 "ОТЛАДКА: TC4D0 — ускорить оплаченные мной работы"
+ dune_debug_tc4d0_hurry_decision_desc:0 "ПРОВЕРКА. Продвигает на 10 ед. все работы, которые вы поддерживаете. Нажимайте до завершения работы."
+ dune_debug_tc4d0_hurry_decision_tooltip:0 "Ускоряет работы, которые вы поддерживаете."

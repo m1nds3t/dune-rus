@@ -1,0 +1,13 @@
+﻿l_russian:
+ dune_activity_academy_visit_selection_tooltip:0 "$dune_academy_activity_description$"
+ dune_activity_academy_visit_guest_help_text:0 "$dune_academy_activity_description$"
+ dune_activity_academy_bg_selection_tooltip:0 "$dune_academy_activity_description$"
+ dune_activity_academy_bg_guest_help_text:0 "$dune_academy_activity_description$"
+ dune_activity_academy_suk_selection_tooltip:0 "$dune_academy_activity_description$"
+ dune_activity_academy_suk_guest_help_text:0 "$dune_academy_activity_description$"
+ dune_activity_academy_ginaz_selection_tooltip:0 "$dune_academy_activity_description$"
+ dune_activity_academy_ginaz_guest_help_text:0 "$dune_academy_activity_description$"
+ dune_activity_academy_visit_host_an_a:0 "$host_activity_a$"
+ dune_activity_academy_bg_host_an_a:0 "$host_activity_a$"
+ dune_activity_academy_suk_host_an_a:0 "$host_activity_a$"
+ dune_activity_academy_ginaz_host_an_a:0 "$host_activity_a$"
