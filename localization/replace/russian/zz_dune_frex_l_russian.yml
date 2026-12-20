@@ -19,3 +19,8 @@
  dune_fremen_adventurer_employer_tt:0 "Отряд фрименов работает только на фрименские сиетчи Арракиса"
  dune_frex_home_employer_tt:0 "Вы не можете брать поручения у изгнавшего вас сиетча"
  dune_fremen_dealing_tt:0 "Заключать такие соглашения можно только с правителями-фрименами на Арракисе. Изгнаннику нельзя заключать их со своим прежним сиетчем."
+ dune_frex.0001.s1:0 "[dune_frex_1.GetNameNoTier]"
+ dune_frex.0001.s2:0 "[dune_frex_2.GetNameNoTier]"
+ dune_frex.0001.s3:0 "[dune_frex_3.GetNameNoTier]"
+ dune_frex.0001.s4:0 "[dune_frex_4.GetNameNoTier]"
+ dune_frex.0001.s5:0 "[dune_frex_5.GetNameNoTier]"

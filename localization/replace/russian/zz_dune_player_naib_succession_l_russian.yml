@@ -4,3 +4,6 @@
  dune_player_naib.0001.a.tt:0 "Новым наибом станет [pn_c1.GetFirstName]. Вы продолжите игру за этого персонажа."
  dune_player_naib.0001.b.tt:0 "Новым наибом станет [pn_c2.GetFirstName]. Вы продолжите игру за этого персонажа."
  dune_player_naib.0001.c.tt:0 "Новым наибом станет [pn_c3.GetFirstName]. Вы продолжите игру за этого персонажа."
+ dune_player_naib.0001.a:0 "[pn_c1.GetFullName]"
+ dune_player_naib.0001.b:0 "[pn_c2.GetFullName]"
+ dune_player_naib.0001.c:0 "[pn_c3.GetFullName]"

@@ -1,0 +1,3 @@
+﻿l_russian:
+ dune_dw_company_name_house:0 "Добывающая компания дома [dw_get_patron.GetHouse.GetBaseNameNoTooltip]"
+ dune_dw_company_name_char:0 "Добывающая компания [dw_get_patron.GetFirstNamePossessiveNoTooltip]"
