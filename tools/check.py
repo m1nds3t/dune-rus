@@ -81,6 +81,11 @@ for path in paths:
         if (key.startswith("mercenary_company_dune_") and key.endswith("_article")
                 and old.strip() == "the" and value == "$POSSESSIVE_SPECIAL$"):
             expected = value
+        # Match vanilla Russian activity_adult_education_host_an_a.
+        if (key in {f"dune_activity_academy_{school}_host_an_a"
+                    for school in ("visit", "bg", "suk", "ginaz")}
+                and old == "an" and value == "$host_activity_a$"):
+            expected = value
         if tokens(value) != tokens(old) + tokens(expected):
             sys.exit(f"{where}: check formatting or substitutions")
         translated.add(key)

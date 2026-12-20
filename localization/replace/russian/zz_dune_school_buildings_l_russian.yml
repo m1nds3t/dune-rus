@@ -23,3 +23,7 @@
  building_dune_ginaz_school_03_desc:0 "Отделение прославленных школ меча Гиназа. Наставники закаляют первоклассных воинов, и один из них может присягнуть вашему двору."
  building_type_dune_ginaz_school_03:0 "Школа Гиназа"
  building_type_dune_ginaz_school_03_desc:0 "Отделение прославленных школ меча Гиназа. Наставники закаляют первоклассных воинов, и один из них может присягнуть вашему двору."
+ dune_attract_suk_toast:0 "К вашему двору на службу поступает [dune_new_specialist.GetFirstName], врач, прошедший обусловливание школы Сук."
+ dune_attract_mentat_toast:0 "К вам на службу поступает [dune_new_specialist.GetFirstName], ментат с полной подготовкой."
+ dune_attract_ginaz_toast:0 "Отныне вашему двору служит клинок мастера меча с Гиназа. Его имя — [dune_new_specialist.GetFirstName]."
+ dune_attract_bg_toast:0 "К вашему двору прибыла [dune_new_specialist.GetFirstName], сестра Бене Гессерит."
