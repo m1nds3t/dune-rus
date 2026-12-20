@@ -1,0 +1,5 @@
+﻿l_russian:
+ building_holy_site_other_grand_temple_01:0 "Великое святилище"
+ building_type_holy_site_other_grand_temple_01:0 "Великое святилище"
+ building_holy_site_other_grand_temple_01_desc:0 "$building_type_holy_site_other_grand_temple_01_desc$"
+ building_type_holy_site_other_grand_temple_01_desc:0 "[holy_site|E] этого округа — величественное святилище, где верующие собираются для совершения обрядов. Будь то увенчанный куполом собор последователей Оранжевой католической Библии, святилище воды в сиетче или закрытый для посторонних храм диковинного культа, здесь сама вера обрела воплощение в камне."
