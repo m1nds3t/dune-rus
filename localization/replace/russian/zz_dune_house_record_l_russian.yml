@@ -1,0 +1,9 @@
+﻿l_russian:
+ dune_house_record:0 "Изучить досье дома"
+ dune_house_record_desc:0 "Открыть досье на дом [recipient.GetHouse.GetName]. Архивисты Ландсраада составляют его поколение за поколением и вносят поправки лишь тогда, когда сам дом даёт им для этого повод."
+ dune_lore.0001.t:0 "Досье дома [recipient.GetHouse.GetName]"
+ dune_lore.0001.desc_open:0 "Папка тоньше, чем вы ожидали, и старше. Архивисты не записывают, что дом о себе рассказывает. На бумагу попадает лишь то, что выдержало проверку временем.\n"
+ dune_lore.0001.desc_signature:0 "\n#EMP Положение.#!\n[recipient.Custom('dune_head_dossier')]\n"
+ dune_lore.0001.desc_ethos:0 "\n#EMP Нрав.#!\n[recipient.Custom('dune_house_ethos')]\n"
+ dune_lore.0001.desc_seat:0 "\n#EMP Резиденция.#!\n[recipient.Custom('dune_house_seat')]"
+ dune_lore.0001.a:0 "Закрыть папку."
