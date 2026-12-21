@@ -1,2 +1,12 @@
 ﻿l_russian:
  dune_fs_install_governor_interaction:0 "Назначить сиридар-наместником"
+ dune_fief_governor_tithe_heavy:0 "Разорительная десятина сиридара"
+ dune_fief_governor_tithe_major:0 "Тяжёлая десятина сиридара"
+ dune_fief_governor_tithe_light:0 "Символическая десятина сиридара"
+ dune_fief_sponsor_dominant:0 "Верховный покровитель феода"
+ dune_fief_sponsor_heavy:0 "Главный покровитель феода"
+ dune_fief_sponsor_standard:0 "Покровитель феода по хартии"
+ dune_fief_sponsor_light:0 "Номинальный покровитель феода"
+ dune_fief_governor_tithe_standard:0 "Десятина сиридара по хартии"
+ dune_fief_sponsor_major:0 "Признанный покровитель феода"
+ dune_fs_granted_fief_opinion:0 "Назначение меня наместником"

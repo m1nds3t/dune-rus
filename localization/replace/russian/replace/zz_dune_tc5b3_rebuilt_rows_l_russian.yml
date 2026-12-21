@@ -1,0 +1,10 @@
+﻿l_russian:
+ laamp_base_2031_contract_scheme:0 "Разрешить налоговый спор"
+ ep3_contract_event.0550.a:0 "Прочесть указания."
+ ep3_contract_event.0550.a.tt:0 "Открыть письмо."
+ laamp_base_2031_contract_scheme_action:0 "Разрешить налоговый спор для"
+ laamp_extra_contract_schemes.0023.a:0 "Поручение выполнено."
+ laamp_rid_councillor_contract_contract:0 "Чиновник в немилости"
+ ep3_contract_event.0560.d.success:0 "Чиновник уволен"
+ ep3_contract_event.0565.a:0 "Срок полномочий истёк."
+ ep3_contract_event.0565.b:0 "Поручение провалено."

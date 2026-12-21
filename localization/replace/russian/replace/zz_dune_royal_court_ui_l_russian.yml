@@ -45,3 +45,5 @@
  court_administrative_desc:1 "[GetPlayer.Custom('dune_court_administrative_desc')]"
  game_concept_court_type:0 "$dune_court_character_label_noble$"
  game_concept_court_language:0 "$dune_court_language_label_noble$"
+ court_nomadic:0 "Совет на пути через пустыню"
+ game_concept_court_amenities:0 "Учреждения дома"

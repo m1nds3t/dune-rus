@@ -1,2 +1,4 @@
 ﻿l_russian:
  dune_hapfx_tt_landed: "Вы правите землями и не являетесь наибом сиетча."
+ dune_hapfx_debug_decision_confirm: "Запустить карту HAP"
+ dune_hapfx_toast_title: "Карта HAP"

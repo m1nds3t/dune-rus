@@ -1,2 +1,6 @@
 ﻿l_russian:
  dune_fsicu_ok: "Да будет так."
+ dune_fsicu_aid_decline: "Не в этом году."
+ dune_fsicu_fx_decision_confirm: "Перейти к следующему шагу"
+ dune_fsicu_fx_toast_title: "Устранение нарушений V6c"
+ dune_fsicu_aid_pay: "Выплатить императорскую помощь."

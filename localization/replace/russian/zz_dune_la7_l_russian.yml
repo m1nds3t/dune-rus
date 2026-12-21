@@ -14,3 +14,5 @@
  dune_la7.0012.desc:0 "Вы раскрыли замысел похитителей. Кто-то намерен лишить вас свободы."
  dune_la7.0012.a:0 "Пусть попробуют."
  secret_dune_sardaukar_desertion_type_desc:0 "$secret_dune_sardaukar_desertion_tooltip_desc$"
+ dune_la7h_a_decision_confirm:0 "Записать часть A"
+ dune_la7h_c_decision_confirm:0 "Записать часть C"

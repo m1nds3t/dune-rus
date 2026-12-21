@@ -1,0 +1,5 @@
+﻿l_russian:
+ dune_debug_ruin_house_decision_title:0 "ОТЛАДКА: разорить дом"
+ dune_debug_restore_house_decision_title:0 "ОТЛАДКА: восстановить дом"
+ dune_debug_tupile_audit_decision_title:0 "ОТЛАДКА: проверка Тупайла"
+ dune_debug_contest_win_decision_title:0 "ОТЛАДКА: победа изгнанника в борьбе за феод"

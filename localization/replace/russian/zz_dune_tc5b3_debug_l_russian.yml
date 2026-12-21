@@ -1,0 +1,8 @@
+﻿l_russian:
+ dune_debug_tc5b3_post_decision_confirm:0 "Разместить"
+ dune_debug_tc5b3_post_rebuilt_decision_confirm:0 "Разместить"
+ dune_debug_tc5b3_finish_success_decision_confirm:0 "Завершить"
+ dune_debug_tc5b3_finish_failure_decision_confirm:0 "Провалить"
+ dune_debug_tc5b3_fame_decision_confirm:0 "Прославить меня"
+ dune_debug_tc5c_post_restored_decision_confirm:0 "Разместить"
+ dune_debug_tc5b3_fame_decision_title:0 "ОТЛАДКА: TC5b — прославить меня"

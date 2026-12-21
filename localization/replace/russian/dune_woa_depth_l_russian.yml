@@ -1,2 +1,5 @@
 ﻿l_russian:
  dune_war_footing_decision: "Перевести дом на военное положение"
+ dune_war_footing_modifier: "На военном положении"
+ dune_woa_vindicated_modifier: "Правота доказана в междоусобице"
+ dune_woa_humbled_modifier: "Унижение в междоусобице"

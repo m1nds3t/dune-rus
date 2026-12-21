@@ -1,2 +1,5 @@
 ﻿l_russian:
  dune_cb_name_alia:0 "Алия"
+ dune_canon_births:0 "Рождение персонажей канона"
+ dune_canon_births_enabled:0 "Включено"
+ dune_canon_births_disabled:0 "Отключено"

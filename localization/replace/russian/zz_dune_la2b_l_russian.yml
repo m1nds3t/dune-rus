@@ -1,2 +1,4 @@
 ﻿l_russian:
  dune_debug_la2b_card_decision_confirm:0 "Запустить проверку"
+ dune_debug_la2b_card_decision_tooltip:0 "Запускает карту LA2b."
+ dune_fcb_toast_title:0 "Карта LA2b"

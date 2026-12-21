@@ -1,0 +1,9 @@
+﻿l_russian:
+ tournament_phase_joust:0 "Схватка на клинках"
+ tournament_phase_melee:0 "Общий бой на клинках"
+ tournament_phase_duel:0 "Поединок мастеров"
+ tournament_phase_archery:0 "Испытание на меткость"
+ tournament_phase_horse_race:0 "Забег по острову"
+ tournament_phase_wrestling:0 "Борцовская схватка"
+ tournament_phase_board_game:0 "Военная игра"
+ tournament_jousting:0 "владение клинком"

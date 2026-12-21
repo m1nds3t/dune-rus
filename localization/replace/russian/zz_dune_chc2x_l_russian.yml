@@ -1,2 +1,6 @@
 ﻿l_russian:
  dune_chc2x_card_decision_confirm:0 "Запустить"
+ dune_chc2x_card_decision_tooltip:0 "Запустить карту CHC2"
+ dune_chc2x.0002.t:0 "CHC2 завершена. Сохраните игру"
+ dune_chc2x.0002.a:0 "Сохранение под именем CHC2_A"
+ dune_chc2x_toast_section_4:0 "CHC2: раздел 4 пройден успешно"

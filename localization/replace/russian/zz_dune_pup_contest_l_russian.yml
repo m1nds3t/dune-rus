@@ -1,3 +1,8 @@
 ﻿l_russian:
  dune_pup_axis_intrigue_desc:0 "Интриги"
  dune_pup_axis_standing_desc:0 "Положение"
+ dune_pup_standing_emperor_desc:0 "Львиный трон"
+ dune_pup_standing_gh_head_desc:0 "Глава Великого дома"
+ dune_pup_standing_inst_head_desc:0 "Глава учреждения"
+ dune_pup_standing_mh_head_desc:0 "Глава Малого дома"
+ dune_pup_axis_diplomacy_desc:0 "Дипломатия"

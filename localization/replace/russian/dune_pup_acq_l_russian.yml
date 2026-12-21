@@ -2,3 +2,6 @@
  dune_pup_place_gh_interaction:0 "Внедрить агента среди глав Великих домов"
  dune_pup_place_mh_interaction:0 "Внедрить агента среди глав Малых и изгнанных домов"
  dune_pup_place_other_interaction:0 "Внедрить агента иного ранга или положения"
+ dune_pup_pl_won_toast:0 "Ваш агент занял место"
+ dune_pup_pl_lost_toast:0 "Назначение сорвалось"
+ dune_pup_ai_placed_on_you_toast:0 "К вам приставили агента"

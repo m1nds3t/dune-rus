@@ -7,3 +7,8 @@
  dune_te4_settle_funds_tt:0 "У вас есть не менее 25 соляриев (для фрименов — 25 очков положения)"
  dune_te4_reason:0 "Искренняя рекомендация"
  dune_te4_opt_water:0 "О воде, которую я задолжал"
+ dune_te4_none_title:0 "Без представления"
+ dune_te4_rival_reason:0 "Соперничество, вражда или война"
+ dune_te4_opt_writ:0 "О моей служебной грамоте"
+ dune_te4_default_opinion:0 "Неоплаченная услуга знакомства"
+ dune_te4_settle_payee_tt:0 "Представивший вас человек жив"

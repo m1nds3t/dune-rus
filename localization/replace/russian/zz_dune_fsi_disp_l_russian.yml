@@ -1,2 +1,7 @@
 ﻿l_russian:
  dune_fsid_ok: "Да будет так."
+ dune_fsid_emp_exec: "Сменить управляющего без признания вины."
+ dune_fsid_emp_withdraw: "Отозвать запрос на проверку."
+ dune_fsid_fx_decision_confirm: "Перейти к следующему шагу"
+ dune_fsid_fx_toast_title: "Решение V6d"
+ dune_fsid_close_reassigned_t: "Смена управляющего без признания вины"

@@ -1,2 +1,5 @@
 ﻿l_russian:
  dune_tsfh_debug_decision_confirm:0 "Запустить"
+ dune_tsfh_fin_a:0 "Понятно"
+ dune_tsfh_toast_title:0 "Проверка TSF"
+ dune_tsfh_fin_t:0 "Проверка TSF завершена"

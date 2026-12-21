@@ -1,2 +1,7 @@
 ﻿l_russian:
  dune_pup_break_hold_interaction:0 "Вырваться из-под контроля"
+ dune_pup_brk_needs_adult_tt:0 "Вы ещё не достигли совершеннолетия"
+ dune_pup_brk_needs_capable_tt:0 "Вы недееспособны"
+ dune_pup_brk_free_toast:0 "Власть над вами сломлена"
+ dune_pup_brk_held_toast:0 "Попытка не удалась"
+ dune_pup_brk_held_tt:0 "Он получает на вас рычаг влияния."

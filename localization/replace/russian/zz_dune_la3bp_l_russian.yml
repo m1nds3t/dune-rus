@@ -1,0 +1,4 @@
+﻿l_russian:
+ dune_debug_la3bp_card_decision_tooltip:0 "Запускает проверку LA3bP."
+ dune_debug_la3bp_card_decision_confirm:0 "Запустить проверку"
+ dune_la3bp_toast_title:0 "Проверка LA3bP"

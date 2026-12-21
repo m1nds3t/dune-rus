@@ -1,0 +1,8 @@
+﻿l_russian:
+ dune_fsib_vote_allow: "Удовлетворить апелляцию."
+ dune_fsib_vote_uphold: "Отклонить апелляцию."
+ dune_fsib_rev_stands: "Решение остаётся в силе."
+ dune_fsib_rev_holds: "Спор остаётся в силе."
+ dune_fsib_ok: "Так и запишем."
+ dune_fsib_fx_decision_confirm: "Запустить проверку"
+ dune_fsib_fx_title: "Испытания управления V6-B"

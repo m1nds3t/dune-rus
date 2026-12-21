@@ -1,3 +1,5 @@
 ﻿l_russian:
  dune_swear_sworn_alliance_interaction:0 "Предложить скрепить союз клятвой"
  dune_sworn_pledge_water_opt:0 "Обязаться внести воду по договору"
+ dune_sworn_alliance_opinion:0 "Присяга моему дому"
+ dune_sworn_alliance_refused_opinion:0 "Отказ от моего предложения о союзе"

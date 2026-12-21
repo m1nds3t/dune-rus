@@ -2,3 +2,6 @@
  dune_bgo_toast_title:0 "Сестринство"
  dune_bgo_debug_decision_confirm:0 "Запустить"
  dune_bgo_review_debug_decision_confirm:0 "Запустить"
+ dune_bgo_attr_debug_decision_confirm:0 "Предпросмотр"
+ dune_bgo_x9_a:0 "Закрыть предпросмотр"
+ dune_bgo_x9_t:0 "ОТЛАДКА: реплики совета"

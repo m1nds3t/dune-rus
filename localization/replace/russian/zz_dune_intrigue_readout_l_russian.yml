@@ -1,3 +1,5 @@
 ﻿l_russian:
  dune_obsintrigue.0001.a:0 "Принято к сведению."
  dune_leverage_secret_interaction:0 "Воспользоваться тайной"
+ dune_obsintrigue.0001.t:0 "Показатели интриг"
+ dune_obs_show_intrigue_decision:0 "Наблюдатель: статистика интриг"

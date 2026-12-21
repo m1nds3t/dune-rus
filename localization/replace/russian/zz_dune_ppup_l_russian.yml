@@ -1,0 +1,9 @@
+﻿l_russian:
+ dune_ppup_chip_ready:0 "готово"
+ dune_ppup_chip_due:0 "уходит"
+ dune_ppup_chip_traced:0 "след обнаружен"
+ dune_ppup_chip_tenure:0 "лет"
+ dune_ppup_chip_rest:0 "отдых"
+ dune_ppup_chip_trace:0 "след"
+ dune_ppup_why_mine:0 "Он ваш агент"
+ dune_ppup_why_in_vendetta:0 "Он ещё не участвует в кровной мести"

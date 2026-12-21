@@ -1,0 +1,4 @@
+﻿l_russian:
+ dune_debug_gh_eligibility_test_decision_confirm:0 "Запустить проверку"
+ dune_debug_gh_force_episode_decision_confirm:0 "Подготовить сценарий"
+ dune_debug_gh_eligibility_test_decision_title:0 "ОТЛАДКА: проверка соответствия GH-01"

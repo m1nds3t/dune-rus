@@ -4,3 +4,7 @@
  decision_group_type_dune_house: "Дела дома"
  decision_group_type_dune_arrakis: "Арракис"
  decision_group_type_dune_fremen: "Сиетч"
+ decision_group_type_dune_faith: "Вера и обряд"
+ decision_group_type_dune_institutions: "Учреждения"
+ decision_group_type_dune_dossiers: "Досье"
+ decision_group_type_dune_dev: "Инструменты отладки"

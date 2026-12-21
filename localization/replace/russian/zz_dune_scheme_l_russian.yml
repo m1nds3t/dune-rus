@@ -1,0 +1,11 @@
+﻿l_russian:
+ dune_scheme_compromised:0 "Разоблачение"
+ dune_debug_scheme_access_confirm:0 "Начать происки"
+ dune_debug_scheme_suborn_confirm:0 "Начать происки"
+ dune_debug_scheme_disinform_confirm:0 "Начать происки"
+ dune_debug_scheme_poison_lawful_confirm:0 "Начать происки"
+ dune_debug_scheme_poison_highcrime_confirm:0 "Начать происки"
+ dune_debug_scheme_poison_rogue_confirm:0 "Начать происки"
+ dune_debug_scheme_clear_confirm:0 "Очистить"
+ dune_scheme_disinformed:0 "Действия по ложным сведениям"
+ dune_debug_scheme_clear:0 "ОТЛАДКА: сбросить состояние происков"

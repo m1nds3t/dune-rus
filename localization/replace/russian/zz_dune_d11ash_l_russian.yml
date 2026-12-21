@@ -1,2 +1,7 @@
 ﻿l_russian:
  dune_d11ash_debug_decision_confirm:0 "Запустить"
+ dune_d11ash_debug_decision_tooltip:0 "Только для отладки. Однократный запуск."
+ dune_d11ash_toast_title:0 "D11ASH запущена"
+ dune_d11ash_fin_t:0 "D11ASH: сохраните игру"
+ dune_d11ash_fin_a:0 "Сохранено"
+ dune_d11ash_tt_once:0 "Уже запускалось в этой партии"

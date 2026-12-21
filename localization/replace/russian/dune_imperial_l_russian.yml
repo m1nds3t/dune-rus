@@ -1,2 +1,6 @@
 ﻿l_russian:
  dune_imperial_favour:0 "Милость Императора"
+ dune_court_emperor:0 "Явиться ко двору на Кайтайне"
+ dune_imperial_displeasure:0 "Немилость Императора"
+ dune_paid_court_opinion:0 "Визит ко двору на Кайтайне"
+ dune_court_emperor_confirm:0 "Отправить посольство на Кайтайн"

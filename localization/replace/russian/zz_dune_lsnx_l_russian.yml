@@ -1,3 +1,5 @@
 ﻿l_russian:
  dune_lsnx_perks_decision_confirm:0 "Выдать навыки"
  dune_lsnx_session_decision_confirm:0 "Открыть"
+ dune_lsnx_perks_decision_tooltip:0 "Карта LSN1, шаг 1"
+ dune_lsnx_session_decision_tooltip:0 "Карта LSN1, шаг 2"

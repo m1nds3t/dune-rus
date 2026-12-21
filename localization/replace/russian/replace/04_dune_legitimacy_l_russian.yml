@@ -1,3 +1,8 @@
 ﻿l_russian:
  dune_fremen_legitimacy_type_name:0 "Авторитет наиба"
  dune_fremen_legitimacy_type_name_possessive:0 "авторитета наиба"
+ game_concept_legitimacy:0 "Законность императорской власти"
+ game_concept_legitimacy_level:0 "Уровень законности императорской власти"
+ game_concept_legitimacy_levels:0 "Уровни законности императорской власти"
+ game_concept_legitimacy_gain:0 "Прирост законности императорской власти"
+ game_concept_legitimacy_expectations:0 "Ожидаемая законность императорской власти"

@@ -1,2 +1,5 @@
 ﻿l_russian:
  dune_dsfx_debug_decision_confirm:0 "Запустить"
+ dune_dsfx_toast_title:0 "Проверка DS"
+ dune_dsfx_fin_a:0 "Понятно"
+ dune_dsfx_fin_t:0 "Проверка DS завершена"
