@@ -8,4 +8,4 @@
  dune_hr_opt_adopt_tt:0 "[dune_hr_heir.GetTitledFirstName] В дом везут [ROOT.House.GetName], Так что [dune_hr_world.Custom('dune_planet_name_line')] Остается под именем Дома, когда место проходит."
  dune_hr_debug_readout_decision:0 "BI-6: вывести данные о сохранении родного мира"
  dune_hr_debug_readout_decision_desc:0 "Инструмент разработчика. Пишет каждый глава Дома, чей родной мир рискует покинуть Дом, чтобы отлаживать.log, с механизмом (закон о династиях или усыновление) каждый будет использовать. Никаких ценностей, обращенных к игрокам."
- dune_hr_debug_readout_decision_tooltip:0 "Сброс домашних мир-сохранение в группе риска голов к debug.log"
+ dune_hr_debug_readout_decision_tooltip:0 "Записать в debug.log список глав домов, рискующих лишиться родного мира"

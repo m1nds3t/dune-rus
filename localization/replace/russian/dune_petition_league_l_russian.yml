@@ -4,6 +4,6 @@
  dune_petition_motion_modifier: "Лига Петиций: отказано в поддержке"
  dune_petition_crisis_modifier: "Петиционная лига: движение по полу"
  dune_petition_granted_modifier: "Прошение удовлетворено — благосклонность Ландсраада"
- dune_petition_league_test_decision: "Лига петиций Force Ландсраад Petition League"
+ dune_petition_league_test_decision: "Отладка: вызвать появление Лиги прошений Ландсраада"
  dune_petition_league_test_decision_desc: "Инструмент Dev: установите давление Лиги Петиций Ландсраад на кризисный порог и запускайте пульс. Смотрите петицию → движение → эскалация кризиса, модификаторы законности и давления на императора и шок от осуждения движения Лэндсрада."
- dune_petition_league_test_decision_tooltip: "Инструмент Dev/observer — заставить Ландсраад Petition League подняться выше"
+ dune_petition_league_test_decision_tooltip: "Для разработчика и наблюдателя — резко усилить Лигу прошений Ландсраада"

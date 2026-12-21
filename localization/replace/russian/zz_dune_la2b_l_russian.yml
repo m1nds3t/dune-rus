@@ -2,7 +2,7 @@
  dune_debug_la2b_card_decision_confirm:0 "Запустить проверку"
  dune_debug_la2b_card_decision_tooltip:0 "Запускает карту LA2b."
  dune_fcb_toast_title:0 "Карта LA2b"
- dune_debug_la2b_card_decision_title:0 "ОТЛАДКА: LA2b the world Commissions (один клик)"
+ dune_debug_la2b_card_decision_title:0 "Отладка: LA2b — заявки планет (одно нажатие)"
  dune_debug_la2b_card_decision_desc:0 "Вынуждает провести конкурс и сессию Лэндсрада открыться, на сессии Лэндсрада посты Гвардии кандидата и Сторожевой гвардии, завершает первое как успех, принимает второе, затем закрывает миры: оно должно закончиться пройденным, без штрафа. Используйте новую игру, а не другую карту LA2. Только Дэв."
  dune_debug_la2b_card_decision_effect:0 "Запускает карту LA2b (скрытые события, около 5 дней)."
  dune_fcb_toast_save:0 "Закончил. Поставьте игру на паузу и сохраните её под именем LA2B_A."

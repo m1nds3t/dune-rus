@@ -17,6 +17,6 @@
  dune_kh_cat_ancestral:0 "Знания предков"
  dune_kh_cat_scripted:0 "Судьбоносное событие"
  dune_kh2_debug_readout_decision:0 "KH-2 — выгрузить сведения о кандидатах"
- dune_kh2_debug_readout_decision_desc:0 "Инструмент разработчика. Записывает в debug.log этап истории, степень признания и катализатор для каждого кандидата в Квисатцы. Игроку эти значения не показываются."
- dune_kh2_debug_readout_decision_tooltip:0 "Выгрузить сведения о состоянии кандидатов KH-2 в debug.log"
+ dune_kh2_debug_readout_decision_desc:0 "Инструмент разработчика. Записывает в debug.log состояние сюжета, признания и катализаторов для каждого кандидата на роль Квисатц Хадераха. Значения игроку не показываются."
+ dune_kh2_debug_readout_decision_tooltip:0 "Записать в debug.log состояние кандидатов KH-2"
  dune_kh2_debug_readout_decision_confirm:0 "Выгрузить"
