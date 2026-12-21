@@ -1,0 +1,7 @@
+﻿l_russian:
+ dune_governor_appt.2.t:0 "Место наместника освободилось"
+ dune_governor_appt.2.desc:0 "Губернаторство в [dune_appt_planet.Custom('dune_planet_name_line')] Стоять пусто. По прерогативе Золотого Львиного Престола, Мы должны назвать нового управляющего, чтобы держать этот мир во имя Нашего — для губернатора, правящего по нашему назначению, а не по крови его отца."
+ dune_governor_appt.2.a:0 "Назначение [dune_gov_cand_1s.GetTitledFirstName] (Управление) [dune_gov_cand_1s.GetSkill( 'stewardship' )])"
+ dune_governor_appt.2.b:0 "Назначение [dune_gov_cand_2s.GetTitledFirstName] (Управление) [dune_gov_cand_2s.GetSkill( 'stewardship' )])"
+ dune_governor_appt.2.c:0 "Назначение [dune_gov_cand_3s.GetTitledFirstName] (Управление) [dune_gov_cand_3s.GetSkill( 'stewardship' )])"
+ dune_governor_appt.2.d:0 "Держите мир под непосредственным имперским управлением"

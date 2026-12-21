@@ -1,0 +1,9 @@
+﻿l_russian:
+ DUNE_FS_LAND_HOST: "Высадить войско на этой планете"
+ dune_fs_pick_vt_port: "В этом мире есть космодром Гильдии"
+ dune_fs_pick_vt_army: "У вас есть поднятая армия в другом мире"
+ dune_fs_pick_vt_boarding: "Ни одна из твоих армий уже не садится на борт"
+ dune_fs_pick_vt_sanction: "Гильдия не закрыла свои корабли для вашего дома"
+ dune_fs_pick.0001.desc: "Гильдия может нести одну из ваших армий в [fs_picked.GetName]. Выберите хозяина по его расположению и наберите силу."
+ dune_fs_pick.0002.desc: "Вашу армию можно погрузить на хайлайнер в пункте [fs_army_loc.GetName] и высадить в космопорту выбранной планеты — [fs_picked.GetName]."
+ dune_fs_pick.0002.a: "Носить их на [fs_picked.GetName]"

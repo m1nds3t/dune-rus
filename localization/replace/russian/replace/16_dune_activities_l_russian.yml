@@ -1,2 +1,11 @@
 ﻿l_russian:
  activity_adult_education:0 "Поездка на учёбу"
+ activity_tournament:0 "Игры Гиназа"
+ activity_witch_ritual:0 "Обряд Бене Гессерит"
+ activity_survey:0 "Инспекция феода"
+ activity_tournament_name:0 "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] Игры в Гиназе"
+ activity_tournament_desc:0 "Проведите фестиваль боевых искусств в традиции борьбы за щиты Мечехозяев Гиназа — поединки клинка, испытания мастерства и шанс привлечь лучших убийц в Известную Вселенную на свою службу."
+ activity_adult_education_name:0 "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] Посещение Академии"
+ activity_adult_education_desc:0 "Проживайте в одной из великих школ — ментатах Лампады, врачах-условиях Сук, Сестринстве Валаха IX или мастерах клинков Гиназа — и возвращайтесь к лучшему для обучения."
+ activity_witch_ritual_name:0 "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] Обряд Бене Гессерит"
+ activity_witch_ritual_desc:0 "Соберите Сестер Бене Гессерита для обряда глубокого обучения — литании против страха, работы Голоса и более тихих тайн, о которых Сестринство не говорит за пределами своего собственного."

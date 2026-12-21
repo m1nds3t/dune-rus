@@ -1,6 +1,6 @@
 ﻿l_russian:
  dune_cyclog.0001.a:0 "Принято к сведению."
  dune_cyclog_readout_decision:0 "Отладка — сводка журнала циклов"
- dune_cyclog_readout_decision_desc:0 "Показать активность трёх циклических ситуаций с начала игры (счётчик лет и число переходов). Подробная хронология и сведения о катализаторах хранятся в debug.log."
+ dune_cyclog_readout_decision_desc:0 "Показать активность трёх циклов ситуаций с начала партии (число лет и переходов). Подробная хронология и сведения о катализаторах записаны в debug.log."
  dune_cyclog.0001.t:0 "Журнал циклов"
- dune_cyclog.0001.desc:0 "Лет с начала игры: [GetGlobalVariable('dune_cyclog_year').GetValue|0]\n\nПереходов между этапами к настоящему времени:\n  Имперский цикл: [GetGlobalVariable('dune_cyclog_imp_trans').GetValue|0]\n  Цикл фрименов (экология): [GetGlobalVariable('dune_cyclog_eco_trans').GetValue|0]\n  Пробуждение фрименов (общество): [GetGlobalVariable('dune_cyclog_soc_trans').GetValue|0]\n\n(Полная история хранится в debug.log. Для поиска по годам используйте TICK, для переходов — 'phase =' и 'ENDING =', для срабатываний катализаторов — CYCCAT.)"
+ dune_cyclog.0001.desc:0 "Лет с начала игры: [GetGlobalVariable('dune_cyclog_year').GetValue|0]\n\nПереходы между фазами:\n  Имперский цикл: [GetGlobalVariable('dune_cyclog_imp_trans').GetValue|0]\n  Цикл фрименов (экология): [GetGlobalVariable('dune_cyclog_eco_trans').GetValue|0]\n  Пробуждение фрименов (общество): [GetGlobalVariable('dune_cyclog_soc_trans').GetValue|0]\n\nПолная история доступна в debug.log. Для поиска по годам используйте TICK, для переходов — «phase =» и «ENDING =», для срабатываний катализаторов — CYCCAT."

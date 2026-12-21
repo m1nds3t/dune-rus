@@ -1,0 +1,6 @@
+﻿l_russian:
+ dune_debug_la8_on_decision_confirm:0 "Выполнить один проход"
+ dune_debug_la8_on_decision_tooltip:0 "Запускает ежегодную проверку LA8."
+ dune_debug_la8_on_decision_title:0 "ОТЛАДКА: лестница для авантюристов: один дополнительный проход"
+ dune_debug_la8_on_decision_desc:0 "Лестница уже на месте. Это проходит один раз в год. Только тестовая игра."
+ dune_debug_la8_on_decision_effect:0 "Один проход по лестнице авантюристов ИИ проходит сейчас."

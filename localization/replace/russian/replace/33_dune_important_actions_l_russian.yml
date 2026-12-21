@@ -1,0 +1,5 @@
+﻿l_russian:
+ action_accolade_can_spend_attribute_click: "#I Щёлкните, чтобы посмотреть список чемпионов#!"
+ action_empty_accolade_slot_unimportant:1 "@warning_icon! #X Чемпион также может быть действительным Преемником для существующей Акколады"
+ action_empty_accolade_slot_click:0 "#I Кликните, чтобы посмотреть своих чемпионов#!"
+ action_can_train_knights_contract: "Вы можете обучить чемпионов выполнять контракт"

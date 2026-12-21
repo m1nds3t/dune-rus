@@ -61,5 +61,5 @@
  dune_debug_i3_identity_facedancer_desc:0 "Создать тайное дело о вашей личности. Вас подменил Лицевой Танцор. Истина глубоко скрыта, круг осведомлённых неизвестен. Чтобы вывести дело на свет, проведите расследование или предайте сведения огласке."
  dune_debug_i3_identity_facedancer_confirm:0 "Создать"
  dune_debug_i3_identity_from_traits:0 "ОТЛАДКА — INT-3, создать дело о личности по моим свойствам"
- dune_debug_i3_identity_from_traits_desc:0 "При наличии свойства face_dancer, ghola или sleeper_conditioning открывает соответствующее дело о личности."
+ dune_debug_i3_identity_from_traits_desc:0 "Если у вас есть свойство «Лицедел», «Гхола» или «Скрытое внушение», запустить соответствующее событие о вашей личности."
  dune_debug_i3_identity_from_traits_confirm:0 "Создать дело"

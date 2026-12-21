@@ -1,0 +1,4 @@
+﻿l_russian:
+ tournament_improved_blade_memory_desc:1 "Искусный оружейник улучшил мой клинок перед важным боем"
+ tournament_improved_blade_memory_second_perspective:1 "Искусный оружейник улучшил ваш клинок перед важным боем"
+ tournament_improved_blade_memory_third_perspective:1 "Искусный оружейник усовершенствован [owner.GetTitledFirstNamePossessive] лезвие перед важным схваткой"

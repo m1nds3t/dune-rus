@@ -74,7 +74,8 @@ for path in paths:
         if key in translated or key not in english[origin]:
             sys.exit(f"{where}: duplicate or unknown key")
         old_version, old = english[origin][key]
-        if version != old_version or (old and not value.strip()):
+        # Some hidden labels deliberately contain one space. Preserve it exactly.
+        if version != old_version or (old and not value.strip() and value != old):
             sys.exit(f"{where}: version mismatch or empty value")
         # Vanilla Russian CK3 uses this marker for mercenary company articles.
         expected = decorations.get(key, "")

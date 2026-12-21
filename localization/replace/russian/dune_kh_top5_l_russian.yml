@@ -1,0 +1,8 @@
+﻿l_russian:
+ dune_kh_top5_decision_confirm: "Изучить реестр"
+ dune_kh_top5.0001.a: "Всё сходится."
+ dune_kh_top5.0001.t: "Реестр Сестринства"
+ dune_kh_top5_decision: "Топ-5 потенциальных возможностей Квисатц Хадерах"
+ dune_kh_top5_decision_desc: "Инструмент Dev: перечислите пять живых людей с самым высоким расчетным баллом KH-потенциала (var:dune_kh_score). Никакого внутриигрового эффекта."
+ dune_kh_top5_decision_tooltip: "Для разработчика и наблюдателя — пять персонажей с наибольшим потенциалом Квисатц Хадераха"
+ dune_kh_top5.0001.desc: "Пять самых близких к рисунку, по скрытому расчёту:\n\n#bold 1.#! [dune_kh_1.GetName] ([dune_kh_1.MakeScope.Var('dune_kh_score').GetValue|2]) — [dune_kh_1.GetHouse.GetName]\n#bold 2.#! [dune_kh_2.GetName] ([dune_kh_2.MakeScope.Var('dune_kh_score').GetValue|2]) — [dune_kh_2.GetHouse.GetName]\n#bold 3.#! [dune_kh_3.GetName] ([dune_kh_3.MakeScope.Var('dune_kh_score').GetValue|2]) — [dune_kh_3.GetHouse.GetName]\n#bold 4.#! [dune_kh_4.GetName] ([dune_kh_4.MakeScope.Var('dune_kh_score').GetValue|2]) — [dune_kh_4.GetHouse.GetName]\n#bold 5.#! [dune_kh_5.GetName] ([dune_kh_5.MakeScope.Var('dune_kh_score').GetValue|2]) — [dune_kh_5.GetHouse.GetName]"

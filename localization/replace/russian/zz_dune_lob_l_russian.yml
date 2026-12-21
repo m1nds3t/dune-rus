@@ -1,2 +1,9 @@
 ﻿l_russian:
  dune_ls_lobby_house_interaction:0 "Добиться поддержки на голосовании"
+ dune_ls_lobby_house_interaction_desc:0 "Тратить влияние на поворот [recipient.GetTitledFirstName]Голос на полу. Монета покупает подход, а не ответ — дом, связанный со своим блоком, или тот, кто мало думает о вас, может принять ваш подарок и проголосовать так, как он хотел."
+ dune_lob_needs_influence_tt:0 "Требует влияния для подхода — вашего собственного, или сидящего агента"
+ dune_lob_cap_reached_tt:0 "Вы уже дважды нажимали на эту сессию"
+ dune_lob_needs_own_vote_tt:0 "Вы, должно быть, проголосовали за себя, прежде чем просить тихий дом стоять с вами"
+ dune_lob_success_tt:0 "[recipient.GetTitledFirstName] Вы будете говорить так, как вы просите"
+ dune_lob_refused_cohesion_tt:0 "[recipient.GetTitledFirstName] не будет выходить из своего блока"
+ dune_lob_refused_opinion_tt:0 "[recipient.GetTitledFirstName] Возьмите свою монету и сохраните свой собственный совет"

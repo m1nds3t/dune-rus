@@ -1,0 +1,7 @@
+﻿l_russian:
+ dune_fs_debug_stage_defeat_decision_confirm: "Навлечь на нас их гнев"
+ dune_fs_debug_stage_defeat_army_name: "Пробное войско"
+ dune_fs_debug_stage_defeat_decision: "ОТЛАДКА: Стадия поражения (тест на отступление)"
+ dune_fs_debug_stage_defeat_decision_desc: "Проверка на отступление. Лидеру другой стороны в одной из ваших войн дается сбор в 30 000 в провинции, где стоит ваша самая большая армия. Ожидайте проиграть битву. Затем прочитайте, куда отступает армия, и спасите, пока она еще отступает."
+ dune_fs_debug_stage_defeat_decision_tooltip: "Только тест. Нужна армия и война."
+ dune_fs_debug_stage_defeat_decision_effect: "Враждебное войско в 30 000 человек появляется там, где стоит ваша самая большая армия. Он распускается, когда война заканчивается."

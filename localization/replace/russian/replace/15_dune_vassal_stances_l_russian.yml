@@ -1,2 +1,4 @@
 ﻿l_russian:
  barons_and_minor_landholders:0 "Малый дом"
+ parochial:0 "Сторонник автономии"
+ barons_and_minor_landholders_desc:0 "$barons_and_minor_landholders$ [vassals|E] Желание свободы и низких налогов, а также потворство имперскому надзору. Все малые дома принимают это решение [vassal_stance|E].\n\n#low $barons_and_minor_landholders$ Вассалы любят, когда их Льеж:#!\n$EFFECT_LIST_BULLET$Низкий [crown_authority|E]\n\n#low $barons_and_minor_landholders$ Вассалы не любят, когда их Льеж:#!\n$EFFECT_LIST_BULLET$Отменить их феодальные\n$EFFECT_LIST_BULLET$Имеет высокий [crown_authority|E]\n\nПредпочитает щедрые и сострадательные [heirs|E]."

@@ -1,2 +1,11 @@
 ﻿l_russian:
  dune_hr_debug_readout_decision_confirm:0 "Выгрузить"
+ dune_homeworld_retention.0001.t:0 "Родной мир и родословная"
+ dune_homeworld_retention.0001.b:0 "Оставить порядок наследования в силе"
+ dune_homeworld_retention.0001.desc:0 "#italic Вне характера: вопрос правопреемства.#!\n\nКак только преемственность встанет, ваш наследник будет [dune_hr_heir.GetTitledFirstName] Кто носит имя другого дома. Когда сиденье проходит, [dune_hr_world.Custom('dune_planet_name_line')] Покинет ли дом [ROOT.House.GetName] с ними.\n\nФауфрелючес утверждает, что домашний мир дома остается с домом. Вы можете быть уверены [dune_hr_world.Custom('dune_planet_name_line')] В пределах Дома сейчас — бесплатно, и не повредив своего положения. Или вы можете оставить преемственность такой, какая она есть."
+ dune_homeworld_retention.0001.a:0 "Держите мир внутри дома"
+ dune_hr_opt_law_tt:0 "Последовательность [dune_hr_world.Custom('dune_planet_name_line')] Он должен следовать линии дома: отныне старший член дома, имеющий право на участие в выборах [ROOT.House.GetName] Наследует его, и наследники другого дома переходят. Ваши дети остаются первыми в очереди."
+ dune_hr_opt_adopt_tt:0 "[dune_hr_heir.GetTitledFirstName] В дом везут [ROOT.House.GetName], Так что [dune_hr_world.Custom('dune_planet_name_line')] Остается под именем Дома, когда место проходит."
+ dune_hr_debug_readout_decision:0 "BI-6: вывести данные о сохранении родного мира"
+ dune_hr_debug_readout_decision_desc:0 "Инструмент разработчика. Пишет каждый глава Дома, чей родной мир рискует покинуть Дом, чтобы отлаживать.log, с механизмом (закон о династиях или усыновление) каждый будет использовать. Никаких ценностей, обращенных к игрокам."
+ dune_hr_debug_readout_decision_tooltip:0 "Записать в debug.log список глав домов, рискующих лишиться родного мира"

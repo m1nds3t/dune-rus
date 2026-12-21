@@ -1,0 +1,10 @@
+﻿l_russian:
+ fill_coffers_mandate:0 "Пополнить казну"
+ swell_armies_mandate:0 "Собрать ополчение"
+ promote_authority_mandate:0 "Укрепить власть"
+ game_concept_co_emperor: "Императорский соправитель"
+ game_concept_co_emperors: "Императорские соправители"
+ game_concept_junior_emperor: "Номинальный соправитель"
+ game_concept_junior_emperors: "Номинальные соправители"
+ dune_regent_coup_family_only_tt: "Регент должен быть из собственного дома подопечного — родственник того же самого [dynasty|E]. Аутсайдер, назначенный регентом, может управлять во имя подопечного, но никогда не может узурпировать правление дома."
+ diarch_children_born_in_purple_if_culturally_appropriate: "Если это разрешено [culture_tradition|E], [diarch|E] [children|E] Он родится на высокой станции."
