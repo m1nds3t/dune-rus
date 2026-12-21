@@ -7,3 +7,5 @@
  tournament_phase_wrestling:0 "Борцовская схватка"
  tournament_phase_board_game:0 "Военная игра"
  tournament_jousting:0 "владение клинком"
+ death_contest_joust_accident:0 "Случайно погиб в ходе лезвийного процесса на Играх Гиназа"
+ death_contest_joust_accident_killer:0 "был случайно убит [TARGET_CHARACTER.GetUIName] в лезвии-суд на Играх Гиназа"

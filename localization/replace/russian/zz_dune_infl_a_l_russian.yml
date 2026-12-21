@@ -1,3 +1,6 @@
 ﻿l_russian:
  dune_infl_a_motion_t:0 "Предложение принято"
  dune_infl_a_fief_t:0 "Победа в борьбе за феод"
+ dune_infl_a_motion_desc:0 "Ваше движение было перенесено в Ландсраад. Ваш дом получил [GetPlayer.MakeScope.ScriptValue('dune_infl_a_motion_value')|0] Влияние."
+ dune_infl_a_fief_desc:0 "Ваш дом получил [GetPlayer.MakeScope.ScriptValue('dune_infl_a_fief_value')|0] Влияние от победы в конкурсе феод [dune_won_planet.GetNameNoTierNoTooltip]."
+ dune_infl_a_lodge_tt:0 "Если это предложение будет выполнено, ваш дом выиграет [GetPlayer.MakeScope.ScriptValue('dune_infl_a_motion_value')|0] Влияние."

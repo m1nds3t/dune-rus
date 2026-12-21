@@ -1,2 +1,4 @@
 ﻿l_russian:
  dune_cp_apt_trained:0 "Обучение в учреждении"
+ dune_cp_apt_graduate:0 "Выпускник: три из четырех дисциплин освоил"
+ dune_cp_apt_master:0 "Мастер: все четыре дисциплины освоены"

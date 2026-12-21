@@ -1,3 +1,5 @@
 ﻿l_russian:
  dune_te9x_trust_opinion:0 "Карта TE9 — доверие"
  dune_te9x_distrust_opinion:0 "Карта TE9 — недоверие"
+ dune_te9x_decision:0 "ОТЛАДКА: Испытайте доверенного человека"
+ dune_te9x_decision_desc:0 "Запускает TE9-кейсы один раз, с проверками на 32, 64, 123 и 368 дней. Следуйте за картой TE9 для сейвов."

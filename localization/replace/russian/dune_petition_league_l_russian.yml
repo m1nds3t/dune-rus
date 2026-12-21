@@ -1,3 +1,9 @@
 ﻿l_russian:
  dune_petition_censure_modifier: "Порицание Ландсраада"
  dune_pl_ai_responded_cooldown: "Ответ на прошение"
+ dune_petition_motion_modifier: "Лига Петиций: отказано в поддержке"
+ dune_petition_crisis_modifier: "Петиционная лига: движение по полу"
+ dune_petition_granted_modifier: "Прошение удовлетворено — благосклонность Ландсраада"
+ dune_petition_league_test_decision: "Лига петиций Force Ландсраад Petition League"
+ dune_petition_league_test_decision_desc: "Инструмент Dev: установите давление Лиги Петиций Ландсраад на кризисный порог и запускайте пульс. Смотрите петицию → движение → эскалация кризиса, модификаторы законности и давления на императора и шок от осуждения движения Лэндсрада."
+ dune_petition_league_test_decision_tooltip: "Инструмент Dev/observer — заставить Ландсраад Petition League подняться выше"

@@ -1,0 +1,5 @@
+﻿l_russian:
+ feature_brooch_centerpiece_cross:0 "[Artifact.GetFeatureText( 'decoration_material_wire' )] медальон"
+ brooch_centerpiece_cross:0 "[ROOT.Char.Custom2_Flag('ArtifactMetalType', SCOPE.GetFlagName('centerpiece_metal'))] медальон"
+ feature_brooch_adornment_runes:0 "скрепленное а [Artifact.GetFeatureText( 'decoration_material_wire' )] Кольцо с геометрическими сигилами"
+ brooch_adornment_runes:0 "скрепленное а [ROOT.Char.Custom2_Flag('ArtifactMetalType', SCOPE.GetFlagName('adornment_runed_ring_metal'))] Кольцо с геометрическими сигилами"

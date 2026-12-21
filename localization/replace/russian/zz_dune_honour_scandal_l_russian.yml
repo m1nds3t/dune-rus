@@ -1,2 +1,5 @@
 ﻿l_russian:
  dune_hon_scandal_modifier:0 "Скандал в доме"
+ dune_hon_scandal_modifier_desc:0 "Об этом стало известно в Ландсрааде. Великие Дома не шокированы — они просто рады, что им есть, что держать."
+ dune_hon_scandal_opinion:0 "Позорят свой дом на публике"
+ house_relation_reason_dune_scandal_desc:0 "Публичный скандал между домами"

@@ -1,2 +1,5 @@
 ﻿l_russian:
  dune_p1log.0001.a:0 "Закрыть"
+ dune_p1_show_audit_decision:0 "Обозреватель: P1 Rank/Status Audit"
+ dune_p1log.0001.t:0 "P1 Ранг / Статус / Почетный аудит"
+ dune_p1log.0001.desc:0 "#T P1 ПРОВЕРКА РАНГА, СТАТУСА И ОБРАЩЕНИЯ#! (живой ежегодный снимок)\n\n#T Положение домов#! - Отлично #Y [ROOT.Var('g').GetValue|0]#! Несовершеннолетний [ROOT.Var('mi').GetValue|0] Клиент [ROOT.Var('cl').GetValue|0] Обездоленный [ROOT.Var('di').GetValue|0] Изгнанный [ROOT.Var('ex').GetValue|0]\n\n#T Аномалии (следует читать 0)#! - Великий дом@rank0 #Y [ROOT.Var('ar0').GetValue|0]#! Несовершеннолетняя одежда в стиле ранга #Y [ROOT.Var('amp').GetValue|0]#! непристойный (непристойный) #Y [ROOT.Var('afn').GetValue|0]#!\n\n#T Активные функции#! - в простом стиле, Сиридар упал #Y [ROOT.Var('ds').GetValue|0]#! Наследники в стиле #Y [ROOT.Var('ns').GetValue|0]#!\nНедостаток покрытия, Великие наследники, пропавшие без вести #Y [ROOT.Var('ng').GetValue|0]#!\n\n#T Свободные места у хранителя#! - наследница #Y [ROOT.Var('nf').GetValue|0]#!/146"

@@ -1,3 +1,6 @@
 ﻿l_russian:
  ROYAL_COURT_NAME:1 "[Character.Custom('dune_court_name_prefix')] [Character.GetPrimaryTitle.GetDefinitiveNameNoTooltip]"
  hold_court.0001.desc:0 "[GetPlayer.Custom('dune_court_intro_a')] [ROOT.Var('num_petitioners').GetValue|V0] [GetPlayer.Custom('dune_court_intro_b')]"
+ hold_court.8340.desc: "[candidate.Custom('GetYoungMiddleAgedOld')] [candidate.GetWomanMan] Шаги передо мной с тихим достоинством, прежде чем глубоко поклониться: \"Приветствую, милорд. Я есть [candidate.GetFirstName], Твой верный слуга. Сегодня я пришел к вам, чтобы найти место в служении вашему Дому.\"\n\n"
+ court_position_desc_poet:0 "Сочинение баллад и сонетов, достойных Большого Дома"
+ court_position_desc_court_jester: "Развлекать двор японцами, достойными Великого Дома"

@@ -1,3 +1,6 @@
 ﻿l_russian:
  dune_house_restoration_claim_modifier: "Притязание на восстановление прав"
  dune_rt_claim_cooldown: "Притязание недавно предъявлено"
+ dune_restoration_test_decision: "(ОТЛАДКА) Причина реставрации принудительного дома"
+ dune_restoration_test_decision_desc: "Инструмент Дева: установите причину восстановления этой сосланной главы Дома до порога терминала и проведите клеща. Смотрите реконструкцию и начало конкурса феод (dune_house_restoration_claim on the House)."
+ dune_restoration_test_decision_tooltip: "Dev/observer tool — форсировать восстановление причины высокой (изгнан только глава Дома)"

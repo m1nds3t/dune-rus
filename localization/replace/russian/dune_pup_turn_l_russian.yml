@@ -1,2 +1,3 @@
 ﻿l_russian:
  dune_pup_turn_lost_toast:0 "Она больше не ваша"
+ dune_pup_turn_lost_toast_desc:0 "[dune_pup_turn_agent.GetTitledFirstName] Она до сих пор носит все, что ты ей сделал. Она больше не носит его с собой [dune_pup_turn_host.GetTitledFirstName] Он стал ее народом."

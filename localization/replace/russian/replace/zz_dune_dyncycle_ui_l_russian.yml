@@ -35,3 +35,4 @@
  dune_dyncycle_debug.0001.desc:0 "Групп участников: [GetGlobalVariable('dune_dc_dbg_grps').GetValue|0]\nГрупп с лидером: [GetGlobalVariable('dune_dc_dbg_lead').GetValue|0]\nВсего участников в группах: [GetGlobalVariable('dune_dc_dbg_parts').GetValue|0]\nВсего участников ситуации: [GetGlobalVariable('dune_dc_dbg_sittot').GetValue|0]\nУчастников с movement_power > 0: [GetGlobalVariable('dune_dc_dbg_pow').GetValue|0]\n#H Участников, у которых top_participant_group совпадает с их группой: [GetGlobalVariable('dune_dc_dbg_topmatch').GetValue|0]#!"
  dune_dyncycle_debug.0001.a:0 "Понятно."
  DYNASTIC_CYCLE_WINDOW_MOVEMENT_TAB_POWER:0 "[movement_power_i][SituationParticipantGroup.MakeScope.Var('movement_power').GetValue|0V]"
+ dune_dyncycle_hidden_decision:0 " "

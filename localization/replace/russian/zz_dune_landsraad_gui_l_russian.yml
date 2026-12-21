@@ -31,3 +31,5 @@
  dune_ls_window_session_voted:0 "#Y Вы уже проголосовали.#! #weak Голосование завершится в конце заседания.#!"
  dune_ls_window_session_done:0 "#weak Собрание вынесло решение. Голосование закрыто до следующего заседания.#!"
  dune_ls_window_vote_button:0 "Проголосовать"
+ dune_ls_window_bloc_stance_for:0 "#Y [Character.MakeScope.GetVariable('dune_ls_gui_bloc_for').GetValue|0] · [Character.MakeScope.GetVariable('dune_ls_gui_bloc_against').GetValue|0]#!"
+ dune_ls_window_bloc_stance_against:0 "#X [Character.MakeScope.GetVariable('dune_ls_gui_bloc_for').GetValue|0] · [Character.MakeScope.GetVariable('dune_ls_gui_bloc_against').GetValue|0]#!"

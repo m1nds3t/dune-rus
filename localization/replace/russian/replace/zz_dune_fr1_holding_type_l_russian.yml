@@ -5,3 +5,4 @@
  ECONOMY_MAP_TOOLTIP_ENTRY:9 "\n[HOLDING.GetProvince.Custom('DuneFr1HoldingType')] «[HOLDING.GetNameNoTooltip]»: @gold_icon![HOLDING.GetIncome|+=1] в месяц"
  NOT_MY_HOLDING_TEXT:9 "[HOLDING.GetProvince.Custom('DuneFr1HoldingTypeConcept')] [holding|E]"
  HOLDING_TYPE:9 "[HOLDING.GetProvince.Custom('DuneFr1HoldingType')] [holding|E]"
+ HOLDING_TT_TYPE:9 "[holding_type|E]: [Holding.GetProvince.Custom('DuneFr1HoldingTypeConcept')]"

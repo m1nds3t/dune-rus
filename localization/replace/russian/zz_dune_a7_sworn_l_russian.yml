@@ -3,3 +3,8 @@
  dune_sworn_pledge_water_opt:0 "Обязаться внести воду по договору"
  dune_sworn_alliance_opinion:0 "Присяга моему дому"
  dune_sworn_alliance_refused_opinion:0 "Отказ от моего предложения о союзе"
+ dune_swear_sworn_alliance_interaction_desc:0 "Между домами есть взаимопонимание, и есть клятвы. Понимание длится до тех пор, пока это удобно. Клятва должна стоить вам чего-то в тот день, когда она станет неудобной, то есть всей ее стоимости.\n\nВы будете связывать [recipient.GetHouse.GetName] к [actor.GetHouse.GetName] Перед Ландсраадом: присягнувший союз, сказанный и свидетельствующий."
+ dune_sworn_needs_ally_tier_tt:0 "Дома должны быть такими, как #Y Союзники#!"
+ dune_sworn_not_already_tt:0 "Ваши дома еще не готовы #Y Клятва#!"
+ dune_sworn_needs_regard_tt:0 "[recipient.GetTitledFirstName] Вы должны быть очень внимательны ()#Y Мнение 40+#!)"
+ dune_sworn_needs_peace_tt:0 "Вы не воюете с [recipient.GetTitledFirstName]"
