@@ -20,7 +20,7 @@
  dune_academy_ui_requirement_readiness:0 "Подтверждённый уровень подготовки пока недостаточен для этой аттестации."
  dune_academy_ui_requirement_campus:0 "Сейчас школа не может принять ученика."
  dune_academy_arrival_mentat_arrival:0 "На Лампадасе вместо учебника меня первым делом встречает вопрос. Наставник выслушивает мой ответ, а затем спрашивает, что именно из сказанного я могу обосновать. С расписанием можно повременить. С моими допущениями, по всей видимости, нельзя."
- dune_activity_academy_visit:0 "Поездка на учёбу в школу ментатов"
+ dune_activity_academy_visit:0 "Учёба в школе ментатов"
  dune_activity_academy_visit_desc:0 "$dune_academy_activity_description$"
  dune_academy_option_purpose:0 "$dune_academy_ui_purpose$"
  dune_academy_purpose_foundation:0 "$dune_academy_purpose_foundation_name$"
