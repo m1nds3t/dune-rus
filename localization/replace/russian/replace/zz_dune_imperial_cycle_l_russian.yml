@@ -130,3 +130,5 @@
  dune_imperial_cycle_participant_group_dune_bloc_group_power_desc:0 "$dune_bloc_group_power_desc$"
  dune_imperial_cycle_participant_group_dune_bloc_group_independent_desc:0 "$dune_bloc_group_independent_desc$"
  dune_imperial_cycle_participant_group_dune_bloc_group_influence_desc:0 "$dune_bloc_group_influence_desc$"
+ dynastic_cycle_sub_region_imperium:0 "Империя"
+ dynastic_cycle_sub_region_imperium_desc:0 "Миры Известной Вселенной под властью Львиного трона."

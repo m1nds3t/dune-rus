@@ -4,3 +4,6 @@
  dune_water_household_burden_toast:0 "Прежде за эту семью отвечал другой человек ([dune_water_fallen.GetName]). Теперь бремя воды и забота о семье ложатся на вас."
  dune_water_life_debt_toast:0 "[dune_water_creditor.GetName] дарует вам жизнь и свободу. Теперь на вас лежит #Y долг воды за жизнь#!."
  dune_discharge_water_burden_decision_desc:0 "Обязанность исполнена. Подопечные выросли, гость ушёл, договор соблюдён. С честью сложите с себя бремя воды. Исполненный долг укрепит ваше положение в сиетче."
+ dune_water_guest_debt_toast_t:0 "Водный долг гостя"
+ dune_water_household_burden_toast_t:0 "Водное бремя семьи"
+ dune_water_life_debt_toast_t:0 "Долг за воду жизни"

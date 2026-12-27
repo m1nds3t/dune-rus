@@ -6,3 +6,4 @@
  dune_petition_contest_not_bidding_tt: "Ваш дом уже не должен участвовать в конкурсе феодалов"
  dune_petition_contest_done_toast: "Мир подал прошение об изменении — он будет следующим перед Ландсраад"
  dune_petitioned_my_fief_opinion: "Поднимите мой мир на перемены"
+ dune_petition_contest_done_toast_t: "Мир, на который подано прошение о смене владельца феода"

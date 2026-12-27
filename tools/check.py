@@ -5,8 +5,10 @@ from collections import Counter
 from pathlib import Path
 
 if __package__:
+    from .dynasty_names import surname_keys
     from .loc_reader import DEFAULT, ROOT, entries, skipped
 else:
+    from dynasty_names import surname_keys
     from loc_reader import DEFAULT, ROOT, entries, skipped
 
 # A closing tag can immediately precede text, e.g. "#!Blades".
@@ -46,17 +48,69 @@ target = ROOT / "localization/replace/russian"
 translated = set()
 supplement = target / "dune_ru_interface_l_russian.yml"
 extra_keys = set()
+ui_values = {}
+court_calls = {}
 required_ui = set("""
 guild_collective_noun sietch_fremen_collective_noun arrakeen_fremen_collective_noun
 deep_desert_fremen_collective_noun Iqrami pam_saint_title_noun_plural_other
 ADVENTURER VASSAL_TOOLTIP CV_REALM_TYPE_HOF FAITH_VIEW_SUB_WINDOW_SAINTS_HEADER TRADE_MARKET_NAME
 hold_court.0021.t
+rule_dune_canon_births
+setting_dune_canon_births_enabled
+setting_dune_canon_births_enabled_desc
+setting_dune_canon_births_disabled
+setting_dune_canon_births_disabled_desc
+rule_dune_dev_tools_rule
+setting_dune_dev_tools_hidden
+setting_dune_dev_tools_hidden_desc
+setting_dune_dev_tools_available
+setting_dune_dev_tools_available_desc
+rule_dune_ai_heir_grooming
+setting_dune_ai_heir_grooming_on
+setting_dune_ai_heir_grooming_on_desc
+setting_dune_ai_heir_grooming_off
+setting_dune_ai_heir_grooming_off_desc
+RELATION_LIST
+dune_acad_log_month_title
+dune_acad_bg_log_month_title
+dune_acad_suk_log_month_title
+dune_acad_ginaz_log_month_title
+trait_breeding_keyline
+arrakeen_fremen_prefix
+sietch_fremen_prefix
+deep_desert_fremen_prefix
+dune_ru_prophecy_sign_tt
+dune_ru_prophecy_eligible_tt
+not_dune_hc_requires_leaked_child_desc_first
+NOT_dune_hc_requires_leaked_child_desc
+holy_order_founded_title
+someone_created_holy_order_message
+dune_zensunni_focus_effect_desc
+dune_era_bloc_effects_concept
+LANDED_TITLE_THIS_EQUAL
+COURT_VISUAL_DUNE_IMPERIAL_ELWYN_R16_1_G1_TITLE
+COURT_VISUAL_DUNE_IMPERIAL_ELWYN_R16_1_G1_DESC
+COURT_VISUAL_DUNE_IMPERIAL_ELWYN_R16_1_G2_TITLE
+COURT_VISUAL_DUNE_IMPERIAL_ELWYN_R16_1_G2_DESC
+COURT_VISUAL_DUNE_IMPERIAL_ELWYN_R16_1_G3_TITLE
+COURT_VISUAL_DUNE_IMPERIAL_ELWYN_R16_1_G3_DESC
 """.split())
+surname_file = target / "dune_ru_dynasty_names_l_russian.yml"
+name_keys = surname_keys(source.parent.parent) - keys - required_ui
+name_seen = set()
 ui_refs = set()
 paths = sorted(target.rglob("*.yml"))
 if not paths:
     sys.exit("No Russian files")
 for path in paths:
+    if path == surname_file:
+        for n, key, version, value in entries(path, True):
+            if (key not in name_keys or key in name_seen or version != "0"
+                    or not re.fullmatch(r"[А-Яа-яЁё’ -]+", value) or not value.strip()):
+                sys.exit(f"{path}:{n} {key}: invalid dynasty name")
+            name_seen.add(key)
+            extra_keys.add(key)
+        continue
     if path == supplement:
         for n, key, version, value in entries(path, True):
             if (key in keys or key in extra_keys or not value.strip() or
@@ -64,6 +118,7 @@ for path in paths:
                     value.count("[") != value.count("]") or version != "0"):
                 sys.exit(f"{path}:{n} {key}: invalid Russian supplement")
             extra_keys.add(key)
+            ui_values[key] = value
             ui_refs.update(re.findall(r"\bdune_ru_\w+", value))
         continue
     origin = path.relative_to(target).with_name(path.name.replace("_l_russian.", "_l_english."))
@@ -78,6 +133,17 @@ for path in paths:
         if version != old_version or (old and not value.strip() and value != old):
             sys.exit(f"{where}: version mismatch or empty value")
         # Vanilla Russian CK3 uses this marker for mercenary company articles.
+        # A decision's root is a scope. Resolve the character before its house.
+        if key == "dune_continue_house_line_tt":
+            old = old.replace("[ROOT.GetHouse.GetName]", "[ROOT.Char.GetHouse.GetName]")
+        # The main-menu encyclopedia has no player. Keep the original
+        # character-dependent call in a separate in-game localization key.
+        if key.startswith("game_concept_") and value.startswith("[SelectLocalization(GetPlayer.IsValid, 'dune_ru_"):
+            call = re.fullmatch(r"\[GetPlayer\.Custom\('(dune_\w+)'\)\]", old)
+            if not call or call[1] + "_noble" not in keys:
+                sys.exit(f"{where}: missing default court text")
+            court_calls["dune_ru_" + key] = old
+            old = f"[SelectLocalization(GetPlayer.IsValid, 'dune_ru_{key}', '{call[1]}_noble')]"
         expected = decorations.get(key, "")
         if (key.startswith("mercenary_company_dune_") and key.endswith("_article")
                 and old.strip() == "the" and value == "$POSSESSIVE_SPECIAL$"):
@@ -87,15 +153,29 @@ for path in paths:
                     for school in ("visit", "bg", "suk", "ginaz")}
                 and old == "an" and value == "$host_activity_a$"):
             expected = value
+        # The education panel reserves one line for a multiline title list.
+        # Move that list to the crown tooltip, using the player heir there.
+        if key == "dune_hedp_heir_to" and old == "[Character.GetHeirToDesc]":
+            if "подсказке" not in value or "корон" not in value:
+                sys.exit(f"{where}: missing heir tooltip hint")
+            old = ""
+        if key == "dune_hedp_heir_role_tt":
+            expected = r"\n\n[GetPlayer.GetPlayerHeir.GetHeirToDesc]"
         if tokens(value) != tokens(old) + tokens(expected):
             sys.exit(f"{where}: check formatting or substitutions")
         translated.add(key)
+for alias, call in court_calls.items():
+    if ui_values.get(alias) != call:
+        sys.exit(f"{alias}: missing or changed in-game court text")
+if name_keys != name_seen:
+    sys.exit(f"Missing Russian dynasty names: {sorted(name_keys - name_seen)[:10]}")
+print(f"Additional dynasty keys: {len(name_seen)}")
 missing_ui = (required_ui | ui_refs) - extra_keys
 if missing_ui:
     sys.exit("Missing Russian UI keys: " + ", ".join(sorted(missing_ui)))
 print(f"EN {len(files)} files, RU {len(paths)} files. Keys: {len(translated)}/{len(keys)}")
 if extra_keys:
-    print(f"Additional Russian UI keys: {len(extra_keys)}")
+    print(f"Additional Russian UI keys: {len(extra_keys - name_seen)}")
 if skipped:
     print(f"Unparsed English lines: {len(skipped)}. First: {skipped[0]}")
 

@@ -27,3 +27,7 @@
  dune_attract_mentat_toast:0 "К вам на службу поступает [dune_new_specialist.GetFirstName], ментат с полной подготовкой."
  dune_attract_ginaz_toast:0 "Отныне вашему двору служит клинок мастера меча с Гиназа. Его имя — [dune_new_specialist.GetFirstName]."
  dune_attract_bg_toast:0 "К вашему двору прибыла [dune_new_specialist.GetFirstName], сестра Бене Гессерит."
+ dune_attract_suk_toast_t:0 "Прибытие врача школы Сук"
+ dune_attract_mentat_toast_t:0 "Прибытие ментата"
+ dune_attract_ginaz_toast_t:0 "Прибытие мастера меча Гиназа"
+ dune_attract_bg_toast_t:0 "Прибытие сестры"

@@ -14,4 +14,4 @@
  COURT_GRANDEUR_CURRENT_LEVEL_TITLE:0 "#T [GetPlayer.Custom('dune_grandeur_name')] — уровень [CourtGrandeurData.GetCurrentLevel]#!"
  COURT_GRANDEUR_LEVEL_TITLE:1 "#T [GetPlayer.Custom('dune_grandeur_name')] — уровень [CourtGrandeurLevel.GetValue]#!"
  artifact_court_grandeur_baseline_add_1_modifier: "[GetPlayer.Custom('dune_grandeur_name')]"
- game_concept_court_grandeur_desc:0 "[GetPlayer.Custom('dune_game_concept_court_grandeur_desc')]"
+ game_concept_court_grandeur_desc:0 "[SelectLocalization(GetPlayer.IsValid, 'dune_ru_game_concept_court_grandeur_desc', 'dune_game_concept_court_grandeur_desc_noble')]"

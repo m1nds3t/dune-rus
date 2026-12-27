@@ -2,7 +2,7 @@
  dune_infl_q_topbar_tt:0 "Влияние: [GetPlayer.GetInfluence|0]\nВлияние представляет собой политическое положение, обязательства и поддержку в рамках имперского порядка.\n\nВаш дом выигрывает [GetPlayer.MakeScope.ScriptValue('dune_infl_q_total_value')|1] Влияние на каждый квартал из источников ниже.\n[GetPlayer.Custom('dune_infl_q_row_base')][GetPlayer.Custom('dune_infl_q_row_hc')][GetPlayer.Custom('dune_infl_q_row_choam')][GetPlayer.Custom('dune_infl_q_row_council')][GetPlayer.Custom('dune_infl_q_row_estate')][GetPlayer.Custom('dune_infl_q_row_dip')][GetPlayer.Custom('dune_infl_q_row_cap')][GetPlayer.Custom('dune_infl_q_row_greg')]\n[GetPlayer.Custom('dune_infl_q_paid')]Влияние добавляется каждые три месяца. Строки источников показывают, сколько ваш дом в настоящее время имеет право получать каждый квартал.\n\nАвтоматический ежемесячный доход отделен от ежеквартальной политической премии вашего дома."
  dune_infl_q_empty:0 ""
  dune_infl_q_row_ex:0 "Сеть изгнания: +1,5 Влияние каждый квартал.\n"
- dune_infl_q_row_gh:0 "Большой дом стоит: +9 Влияние каждый квартал.\n"
+ dune_infl_q_row_gh:0 "Статус Великого дома даёт +9 ед. влияния в квартал.\n"
  dune_infl_q_row_mh:0 "Небольшая дом / губернатор: +3 Влияние каждый квартал.\n"
  dune_infl_q_row_hc_t:0 "Место в Высшем совете: +6 Влияние каждый квартал.\n"
  dune_infl_q_row_choam_t:0 "Руководство КООАМ: +3 Влияние на каждый квартал.\n"
