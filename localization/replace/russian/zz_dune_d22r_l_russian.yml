@@ -1,0 +1,11 @@
+﻿l_russian:
+ dune_d22_raised.t:0 "Возвышение вашего дома"
+ dune_d22_raised.desc:0 "Вместе с Арракисом вы получили место среди Великих домов. Теперь ваш дом заседает в Ландсрааде."
+ dune_d22_convention.t:0 "Великая конвенция остаётся в силе"
+ dune_d22_convention.desc:0 "Инициатор войны — [attacker.GetUIName]. Цель — [defender.GetUIName]. Конвенция запрещает такую войну, поэтому она закончилась, не успев начаться. Вступить в неё нельзя."
+ dune_d22_gvc_world_tt:0 "Вы владеете планетой, которую можно пожаловать по хартии"
+ dune_d22_gvc_landless_tt:0 "[recipient.GetShortUIName] не владеет землями"
+ dune_d22_gvc_fit_tt:0 "[recipient.GetShortUIName] на свободе и может править"
+ dune_d22_gvc_band_tt:0 "[recipient.GetShortUIName] не возглавляет отряд, который был бы в [recipient.GetHerHis] полном распоряжении"
+ dune_d22_gvc_heir_tt:0 "[recipient.GetShortUIName] не является вашим наследником"
+ dune_d22_gvc_bound_tt:0 "У персонажа [recipient.GetShortUIName] ещё нет ни хартии, ни предложения, ни покровителя"

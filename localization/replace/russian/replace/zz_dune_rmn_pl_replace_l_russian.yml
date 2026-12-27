@@ -1,0 +1,4 @@
+﻿l_russian:
+ FACTION_WINDOW_POPUP_PRESS_DEMANDS_DESC:9 "Фракция «[FACTION.GetName]» предъявит требование персонажу [FACTION.GetTarget.GetUIName]. [FACTION.GetTarget.GetSheHe|U] может уступить, отказать, передать дело Судье или попытаться подкупить кого-то из вас. Если [FACTION.GetTarget.GetSheHe] откажет, вам решать, браться ли за оружие."
+ FACTION_WINDOW_PRESS_DEMANDS_TT_DESC:9 "Вы выберете требование и передадите его покровителю. Сам по себе отказ к войне не приведёт."
+ FACTION_WINDOW_PRESS_DEMANDS_TT_LEADER_PLAYER:9 "Вы возглавляете протест и можете предъявить требование в любой момент. Если численность ваших войск меньше 80% от численности войск покровителя, отказ ему ничего не будет стоить."

@@ -57,3 +57,8 @@
  dune_aud.0300.dune_sand_runner_court_position:0 "[dune_aud_asker.GetShortUIName] просит предоставить вакантную должность «$dune_sand_runner_court_position$»."
  dune_aud.0300.dune_stillwright_court_position:0 "[dune_aud_asker.GetShortUIName] просит предоставить вакантную должность «$dune_stillwright_court_position$»."
  dune_aud.0300.dune_teacher_of_wali_court_position:0 "[dune_aud_asker.GetShortUIName] просит предоставить вакантную должность «$dune_teacher_of_wali_court_position$»."
+ dune_aud_opt_water_grace:0 "Попросить отсрочку на сезон по моему долгу воды"
+ dune_aud.0100.desc_grace:0 "[dune_aud_asker.GetShortUIName] просит отсрочить уплату долга воды на сезон. Дадите должнику ещё один расчётный срок?"
+ dune_aud.0100.c:0 "Даю вам время до следующего расчёта."
+ dune_aud_water_grace_tt:0 "Отсрочить признание долга просроченным на год. Для каждого долга это можно сделать лишь раз. Как только сиетч оправится, он обязан вернуть воду при первом же годовом расчёте."
+ dune_aud_done_water_grace:0 "У вас есть время до следующего расчёта, чтобы вернуть долг воды."

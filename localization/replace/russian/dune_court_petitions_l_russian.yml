@@ -1,6 +1,6 @@
 ﻿l_russian:
  dune_court.1.t:0 "Дело о воде"
- dune_court.1.desc:0 "[petitioner.GetTitledFirstName] предстаёт перед вами, склонив голову и тщательно подбирая слова. [petitioner.GetHerHis|U] семья выросла, а [petitioner.GetHerHis] доля воды осталась прежней. В этом мире каждый литр на счету, и теперь [petitioner.GetSheHe] просит увеличить паёк."
+ dune_court.1.desc:0 "[petitioner.GetTitledFirstName] склоняет голову перед вами и осторожно подбирает слова. [petitioner.GetHerHis|U] семья выросла, а [petitioner.GetHerHis] доля воды осталась прежней. [petitioner.GetSheHe|U] не говорит, будто цистерны пустеют, лишь напоминает, что норму установили, когда ртов было меньше, и просит её увеличить."
  dune_court.1.a:0 "Увеличить паёк."
  dune_court.1.a.tt:0 "−25 золота · [petitioner.GetFirstName] будет лучшего мнения о вас"
  dune_court.1.b:0 "Воду по первой просьбе не раздают."

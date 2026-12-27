@@ -1,0 +1,5 @@
+﻿l_russian:
+ dune_sgh_got.t:0 "Печатка дома теперь у вас"
+ dune_sgh_got.desc:0 "Прежде печатку дома хранил другой человек — [dune_sgh_kin.GetShortUIName|U]. Теперь дом возглавляете вы, и печатку переслали вам."
+ dune_sgh_gave.t:0 "Вы передаёте печатку"
+ dune_sgh_gave.desc:0 "Теперь ваш дом возглавляет [dune_sgh_head.GetShortUIName|U]. Вы отослали печатку новому главе дома."

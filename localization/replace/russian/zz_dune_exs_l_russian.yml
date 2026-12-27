@@ -1,0 +1,4 @@
+﻿l_russian:
+ DUNE_EXILE_SEAT_NAME:0 "Дом [dune_exs_seat_house.GetBaseNameNoTooltip] в изгнании"
+ dune_exs_kept.t:0 "Ваш дом сохранил владения"
+ dune_exs_kept.desc:0 "Ваш дом вновь получил убежище на Тупайле вместе с родовым титулом и поместьем."

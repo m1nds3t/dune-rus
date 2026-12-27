@@ -1,0 +1,8 @@
+﻿l_russian:
+ dune_gl7c_ai_old_imperial: "До падения Коррино дом входил в императорский блок"
+ dune_gl7c_ai_lapsed: "Император не выдержал испытания властью"
+ dune_gl7c_ai_testing: "Император ещё не доказал своё право на власть"
+ dune_gl7c_ai_marriage: "Дом связан с Коррино брачными узами"
+ dune_gl7c_msg_league: "Число Великих домов, поклявшихся в этом году поддержать притязания дома Коррино, — [GetGlobalVariable('dune_gl7c_new').GetValue|0]. Всего домов в Лиге знати — [GetGlobalVariable('dune_sys_gllg_c_n').GetValue|0]."
+ dune_gl7c_ans_desc: "Ландсраад признал право на возвращение дома Коррино на Львиный трон. Претендент — [SCOPE.sCharacter('dune_gls_claimant').GetTitledFirstName]. За него отдано [GetGlobalVariable('dune_gls_ans_share').GetValue|0]% голосов по весу. Большинство получено в [GetGlobalVariable('dune_gls_ans_blocs').GetValue|0] из семи блоков. Великие дома ждут вашего ответа."
+ dune_gl7c_ans_a_tt: "Львиный трон и Кайтайн возвращаются дому Коррино. Вы присягаете вернувшемуся Императору и сохраняете планеты своего дома. Следующие двадцать лет ваш дом не сможет претендовать на престол."
