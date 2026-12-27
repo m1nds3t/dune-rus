@@ -6,9 +6,11 @@ from pathlib import Path
 
 if __package__:
     from .dynasty_names import surname_keys
+    from .given_names import given_keys, russian_name, verify_given_names
     from .loc_reader import DEFAULT, ROOT, entries, skipped
 else:
     from dynasty_names import surname_keys
+    from given_names import given_keys, russian_name, verify_given_names
     from loc_reader import DEFAULT, ROOT, entries, skipped
 
 # A closing tag can immediately precede text, e.g. "#!Blades".
@@ -34,6 +36,31 @@ for skill in ("diplomacy", "martial", "stewardship", "intrigue", "learning"):
     decorations[f"dune_om7a.0002.{skill}.tt"] = (
         f"[GetModifier('dune_om7a_counsel_{skill}').GetNameWithTooltip] [{skill}_i] #P #!"
     )
+
+
+def scripts(folder):
+    return "\n".join(
+        re.sub(r"#.*", "", file.read_text("utf-8-sig"))
+        for file in sorted((source.parents[1] / "common" / folder).rglob("*.txt"))
+    )
+
+
+def generated_labels():
+    # CK3 looks up these keys even when there is no corresponding English line.
+    for key in re.findall(r"(?m)^(\w+)\s*=\s*\{", scripts("religion/religion_types")):
+        yield key + "_desc"
+    for key in re.findall(r"(?m)^[ \t]*(dune_academy_\w*study_phase)\s*=\s*\{",
+                          scripts("activities/activity_types")):
+        yield key + "_desc"
+    for key, body in re.findall(r"(?ms)^(dune_\w+_government)\s*=\s*\{(.*?)^\}",
+                                scripts("governments")):
+        if re.search(r"\bdomicile_type\s*=", body):
+            yield key + "_potential_domicile"
+    yield from re.findall(r"(?m)^(dune_cb_\w+)\s*=\s*\{", scripts("casus_belli_types"))
+    # Unused placeholders and hidden AI cooldowns in 0.24.010.
+    hidden = {"dune_hap_gap_bgt", "dune_hap_gap_nav", "dune_hap_gap_tlx", "dune_hap_gap_taster",
+              "dune_i3_ai_blackmail_cooldown", "dune_i3_ai_forum_cooldown", "dune_mov_ai_responded_cooldown"}
+    yield from set(re.findall(r"(?m)^(dune_\w+)\s*=\s*\{", scripts("modifiers"))) - hidden
 
 
 source = (Path(sys.argv[1]) if len(sys.argv) > 1 else DEFAULT) / "localization/english"
@@ -95,30 +122,40 @@ COURT_VISUAL_DUNE_IMPERIAL_ELWYN_R16_1_G2_DESC
 COURT_VISUAL_DUNE_IMPERIAL_ELWYN_R16_1_G3_TITLE
 COURT_VISUAL_DUNE_IMPERIAL_ELWYN_R16_1_G3_DESC
 """.split())
+generated = set(generated_labels())
+required_ui.update(generated - keys)
 surname_file = target / "dune_ru_dynasty_names_l_russian.yml"
 name_keys = surname_keys(source.parent.parent) - keys - required_ui
 name_seen = set()
+given_file = target / "dune_ru_given_names_l_russian.yml"
+given = given_keys(source.parent.parent)
+given_seen = set()
 ui_refs = set()
 paths = sorted(target.rglob("*.yml"))
 if not paths:
     sys.exit("No Russian files")
 for path in paths:
-    if path == surname_file:
+    if path in (surname_file, given_file):
+        allowed = name_keys if path == surname_file else given - keys - required_ui - name_keys
+        seen = name_seen if path == surname_file else given_seen
         for n, key, version, value in entries(path, True):
-            if (key not in name_keys or key in name_seen or version != "0"
-                    or not re.fullmatch(r"[А-Яа-яЁё’ -]+", value) or not value.strip()):
-                sys.exit(f"{path}:{n} {key}: invalid dynasty name")
-            name_seen.add(key)
+            if key not in allowed or key in extra_keys or version != "0" or not russian_name(value):
+                sys.exit(f"{path}:{n} {key}: invalid name")
+            seen.add(key)
             extra_keys.add(key)
         continue
     if path == supplement:
         for n, key, version, value in entries(path, True):
             if (key in keys or key in extra_keys or not value.strip() or
+                    (key in given and not russian_name(value)) or
                     (key not in required_ui and not key.startswith("dune_ru_")) or
                     value.count("[") != value.count("]") or version != "0"):
                 sys.exit(f"{path}:{n} {key}: invalid Russian supplement")
             extra_keys.add(key)
             ui_values[key] = value
+            if key in generated or key in {"dune_ru_seat_name", "dune_ru_seat_desc", "dune_ru_high_table"}:
+                ui_refs.update(set(re.findall(r"\$(\w+)\$", value)) - {"potential_domicile"})
+                ui_refs.update(re.findall(r"'(dune_\w+)'", value))
             ui_refs.update(re.findall(r"\bdune_ru_\w+", value))
         continue
     origin = path.relative_to(target).with_name(path.name.replace("_l_russian.", "_l_english."))
@@ -129,6 +166,8 @@ for path in paths:
         if key in translated or key not in english[origin]:
             sys.exit(f"{where}: duplicate or unknown key")
         old_version, old = english[origin][key]
+        if key in given and not russian_name(value):
+            sys.exit(f"{where}: expected a Russian given name")
         # Some hidden labels deliberately contain one space. Preserve it exactly.
         if version != old_version or (old and not value.strip() and value != old):
             sys.exit(f"{where}: version mismatch or empty value")
@@ -136,6 +175,19 @@ for path in paths:
         # A decision's root is a scope. Resolve the character before its house.
         if key == "dune_continue_house_line_tt":
             old = old.replace("[ROOT.GetHouse.GetName]", "[ROOT.Char.GetHouse.GetName]")
+        # In these interactions ROOT is not the selected opponent or leader.
+        if key == "dune_declare_resistance_desc":
+            old = old.replace("[ROOT.Char.GetTitledFirstName]", "[recipient.GetName]")
+        if key == "dune_join_resistance_desc":
+            old = old.replace("[ROOT.Char.GetTitledFirstName]", "").replace("[ROOT.Char.", "[recipient.")
+        if re.fullmatch(r"building_(?:type_)?castle_0[1-4](?:_desc)?", key):
+            part, suffix = ("desc", "_desc") if key.endswith("_desc") else ("name", "")
+            if tokens(old) or (not suffix and old != "House Citadel"):
+                sys.exit(f"{where}: review new castle text")
+            old = f"[SelectLocalization(GetPlayer.IsValid, 'dune_ru_seat_{part}', 'dune_ru_citadel{suffix}')]"
+        if key == "court_food_quality_exotic" and old == "[GetPlayer.Custom('dune_court_food_quality_exotic')]":
+            old = "[SelectLocalization(GetPlayer.IsValid, 'dune_ru_high_table', 'dune_court_food_quality_exotic_noble')]"
+        ui_refs.update(re.findall(r"\bdune_ru_\w+", value))
         # The main-menu encyclopedia has no player. Keep the original
         # character-dependent call in a separate in-game localization key.
         if key.startswith("game_concept_") and value.startswith("[SelectLocalization(GetPlayer.IsValid, 'dune_ru_"):
@@ -170,21 +222,16 @@ for alias, call in court_calls.items():
 if name_keys != name_seen:
     sys.exit(f"Missing Russian dynasty names: {sorted(name_keys - name_seen)[:10]}")
 print(f"Additional dynasty keys: {len(name_seen)}")
-missing_ui = (required_ui | ui_refs) - extra_keys
+print(f"Additional given names: {len(given_seen)}")
+verify_given_names(source.parent.parent, given, translated | extra_keys)
+missing_ui = (required_ui | ui_refs | generated) - extra_keys - translated
 if missing_ui:
     sys.exit("Missing Russian UI keys: " + ", ".join(sorted(missing_ui)))
 print(f"EN {len(files)} files, RU {len(paths)} files. Keys: {len(translated)}/{len(keys)}")
 if extra_keys:
-    print(f"Additional Russian UI keys: {len(extra_keys - name_seen)}")
+    print(f"Additional Russian UI keys: {len(extra_keys - name_seen - given_seen)}")
 if skipped:
     print(f"Unparsed English lines: {len(skipped)}. First: {skipped[0]}")
-
-
-def scripts(folder):
-    return "\n".join(
-        re.sub(r"#.*", "", file.read_text("utf-8-sig"))
-        for file in sorted((source.parents[1] / "common" / folder).rglob("*.txt"))
-    )
 
 
 def check_bookmarks():
