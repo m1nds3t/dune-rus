@@ -7,10 +7,12 @@ from pathlib import Path
 if __package__:
     from .dynasty_names import surname_keys
     from .given_names import given_keys, russian_name, verify_given_names
+    from .investiture import PANEL, planet_panel
     from .loc_reader import DEFAULT, ROOT, entries, skipped
 else:
     from dynasty_names import surname_keys
     from given_names import given_keys, russian_name, verify_given_names
+    from investiture import PANEL, planet_panel
     from loc_reader import DEFAULT, ROOT, entries, skipped
 
 # A closing tag can immediately precede text, e.g. "#!Blades".
@@ -47,6 +49,7 @@ def scripts(folder):
 
 def generated_labels():
     # CK3 looks up these keys even when there is no corresponding English line.
+    yield from re.findall(r"(?m)^(dune_\w+)\s*=\s*\{", scripts("opinion_modifiers"))
     for key in re.findall(r"(?m)^(\w+)\s*=\s*\{", scripts("religion/religion_types")):
         yield key + "_desc"
     for key in re.findall(r"(?m)^[ \t]*(dune_academy_\w*study_phase)\s*=\s*\{",
@@ -63,6 +66,45 @@ def generated_labels():
     yield from set(re.findall(r"(?m)^(dune_\w+)\s*=\s*\{", scripts("modifiers"))) - hidden
 
 
+# In Russian CK3 GetName on a faith returns a stem for adding a case ending.
+standalone_faith = re.compile(r"\[([\w.]*GetFaith|\w*_faith)\.GetName(NoTooltip)?\](?![а-яё])")
+faith_names = {
+    "dune_fief_contest.0001.desc", "ep3_contract_event.0085.desc_bad",
+    "laamp_extra_contract_schemes.0002.desc_learning", "laamp_base_contract_schemes.0311.b",
+    "coronation_events.1028.t", "coronation_events.6130.ending_dharmic_guest",
+    "coronation_events.6130.a.flavor",
+}
+
+
+def check_display_names(mod, values):
+    for key, value in values.items():
+        if key.startswith("trait_") and value.strip() and value == values.get(key + "_desc"):
+            sys.exit(f"{key}: trait name repeats its description")
+        if standalone_faith.search(value) or re.search(r"\.GetCollectiveNoun(?:NoTooltip)?\](?![а-яё])", value):
+            sys.exit(f"{key}: standalone adjective stem")
+    # Conservative character budgets for the fixed-width slots in the two tabs.
+    for key, limit in {"head_field": 10, "head_bid": 12, "head_works": 16,
+                       "head_patrons": 28, "ph2": 8, "bidders": 11}.items():
+        if len(values["dune_fcup_" + key]) > limit:
+            sys.exit(f"dune_fcup_{key}: check label width in the fief contest")
+    for kind in ("culture", "faith"):
+        key = f"dune_gp_planet_{kind}_label"
+        if len(TOKEN.sub("", values[key]).strip()) > 16:
+            sys.exit(f"{key}: check label width in the planet panel")
+    panel, labels = planet_panel(mod)
+    for key in labels["culture"] | labels["faith"]:
+        if not values.get(key, "").strip():
+            sys.exit(f"{PANEL}: missing Russian name for {key}")
+    stems = set(re.findall(r"(?m)^(\w+)\s*=\s*\{", scripts("religion/faith_types")))
+    stems.update(k + "_collective_noun" for k in re.findall(
+        r"(?m)^(\w+)\s*=\s*\{", scripts("culture/cultures")))
+    for path in (mod / "gui").rglob("*.gui"):
+        content = panel if path == mod / PANEL else path.read_text("utf-8-sig")
+        used = stems.intersection(re.findall(r'\btext\s*=\s*"(\w+)"', re.sub(r"#.*", "", content)))
+        if used:
+            sys.exit(f"{path.name}: check standalone names: {sorted(used)}")
+
+
 source = (Path(sys.argv[1]) if len(sys.argv) > 1 else DEFAULT) / "localization/english"
 files = sorted(source.rglob("*.yml"))
 if not files:
@@ -73,6 +115,7 @@ for path in files:
 keys = {k for group in english.values() for k in group}
 target = ROOT / "localization/replace/russian"
 translated = set()
+russian = {}
 supplement = target / "dune_ru_interface_l_russian.yml"
 extra_keys = set()
 ui_values = {}
@@ -166,6 +209,10 @@ for path in paths:
         if key in translated or key not in english[origin]:
             sys.exit(f"{where}: duplicate or unknown key")
         old_version, old = english[origin][key]
+        if key in faith_names:
+            old = standalone_faith.sub(r"[\1.GetAdjective\2]", old)
+        if key == "prelude_events.0110.desc":
+            old = old.replace("[guest_culture.GetCollectiveNounNoTooltip]", "[guest_culture.GetNameNoTooltip]")
         if key in given and not russian_name(value):
             sys.exit(f"{where}: expected a Russian given name")
         # Some hidden labels deliberately contain one space. Preserve it exactly.
@@ -216,6 +263,8 @@ for path in paths:
         if tokens(value) != tokens(old) + tokens(expected):
             sys.exit(f"{where}: check formatting or substitutions")
         translated.add(key)
+        russian[key] = value
+check_display_names(source.parent.parent, russian | ui_values)
 for alias, call in court_calls.items():
     if ui_values.get(alias) != call:
         sys.exit(f"{alias}: missing or changed in-game court text")
