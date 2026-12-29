@@ -1,2 +1,2 @@
 ﻿l_russian:
- scrape_the_barrel_decision_desc:0 "Моя семья лишена квалифицированных специалистов, чтобы заполнить многие судебные должности, необходимые для поддержания процветания [ROOT.Char.GetPrimaryTitle.GetTierAsNameNoTooltip]!  Суду не хватает того, [game_concept_court_grandeur] Это заслуживает, но, возможно, решение здесь лежит в самых маловероятных местах."
+ scrape_the_barrel_decision_desc:0 "Чтобы моё владение, [ROOT.Char.GetPrimaryTitle.GetTierAsNameNoTooltip], процветало, мне нужны умелые люди на множество придворных должностей. А взять их негде! Мой двор заслуживает большего. Где былое [game_concept_court_grandeur]? Впрочем, возможно, искать ответ стоит там, где я меньше всего ожидаю его найти…"

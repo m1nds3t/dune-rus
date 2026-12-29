@@ -4,6 +4,6 @@
  dune_lob_needs_influence_tt:0 "Требует влияния для подхода — вашего собственного, или сидящего агента"
  dune_lob_cap_reached_tt:0 "Вы уже дважды нажимали на эту сессию"
  dune_lob_needs_own_vote_tt:0 "Вы, должно быть, проголосовали за себя, прежде чем просить тихий дом стоять с вами"
- dune_lob_success_tt:0 "[recipient.GetTitledFirstName] Вы будете говорить так, как вы просите"
+ dune_lob_success_tt:0 "[recipient.GetTitledFirstName] скажет то, о чём вы просите"
  dune_lob_refused_cohesion_tt:0 "[recipient.GetTitledFirstName] не будет выходить из своего блока"
- dune_lob_refused_opinion_tt:0 "[recipient.GetTitledFirstName] Возьмите свою монету и сохраните свой собственный совет"
+ dune_lob_refused_opinion_tt:0 "[recipient.GetTitledFirstName] берёт деньги, но свои мысли держит при себе"
