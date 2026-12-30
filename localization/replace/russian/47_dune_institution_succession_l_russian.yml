@@ -1,5 +1,5 @@
 ﻿l_russian:
- dune_mentat_office_succession_law:0 "Владение искусством школы"
+ dune_mentat_office_succession_law:0 "Мастерство ментата"
  dune_mentat_vote_learning:0 "Мастерство анализа"
  dune_mentat_vote_diligent:0 "Трудолюбие"
  dune_mentat_vote_patient:0 "Терпение"
@@ -7,5 +7,5 @@
  dune_mentat_vote_erratic:0 "Помутнение рассудка"
  dune_mentat_vote_wrathful:0 "Гневливость"
  dune_mentat_vote_stewardship:0 "Управление школой"
- dune_mentat_office_succession_law_effects:0 "Колледж Мастеров присуждает Директорство по наиболее совершенному Ментату школы. Ни кровь, ни имперская милость не имеют к этому никакого отношения."
- dune_mentat_vote_already_an_office:0 "Уже обременены офисом учреждения"
+ dune_mentat_office_succession_law_effects:0 "Коллегия мастеров выбирает главой школы самого искусного ментата. Ни происхождение, ни благосклонность Императора на выбор не влияют."
+ dune_mentat_vote_already_an_office:0 "Уже занимает должность в одной из организаций"
