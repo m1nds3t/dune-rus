@@ -16,8 +16,8 @@ def main():
     mod = parser.parse_args().mod.resolve()
     if ROOT.resolve().is_relative_to(mod):
         parser.error("Папка перевода должна находиться за пределами оригинала.")
-    if 'version="0.24.010"' not in (mod / "descriptor.mod").read_text(encoding="utf-8-sig").splitlines():
-        parser.error("Для этой сборки нужна версия 0.24.010 оригинального мода.")
+    if 'version="0.24.163"' not in (mod / "descriptor.mod").read_text(encoding="utf-8-sig").splitlines():
+        parser.error("Для этой сборки нужна версия 0.24.163 оригинального мода.")
     targets = [ROOT / "common", ROOT / "history", ROOT / "gui"]
     for target in targets:
         if target.exists() or target.is_symlink():

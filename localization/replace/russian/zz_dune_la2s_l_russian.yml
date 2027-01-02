@@ -1,6 +1,6 @@
 ﻿l_russian:
  camp_purpose_dune_smuggler:0 "Контрабандист"
- camp_purpose_dune_smuggler_effects:0 "Отряд занимается тайными перевозками, выступает посредником в негласных сделках и доставляет грузы без огласки. Капитаны ищут заказчиков среди Великих домов и имперских губернаторов.\n$EFFECT_LIST_BULLET$Выполняет поручения Великих домов и имперских губернаторов по контрабанде за золото, престиж и благосклонность\n$EFFECT_LIST_BULLET$Берётся за обычные поручения, кроме задания «Выследить контрабандистов пряности»\n$EFFECT_LIST_BULLET$Чаще находит [Concept('task_contracts', 'контракты')|E], связанные с преступлениями и интригами"
+ camp_purpose_dune_smuggler_effects:0 "Отряд занимается тайными перевозками, выступает посредником в негласных сделках и доставляет грузы без огласки. Капитаны ищут заказчиков среди Великих домов и имперских губернаторов.\n$EFFECT_LIST_BULLET$Выполняет поручения Великих домов и имперских губернаторов по контрабанде за золото, положение и благосклонность\n$EFFECT_LIST_BULLET$Берётся за обычные поручения, кроме задания «Выследить контрабандистов пряности»\n$EFFECT_LIST_BULLET$Чаще находит [Concept('task_contracts', 'контракты')|E], связанные с преступлениями и интригами"
  camp_purpose_dune_smuggler_tt:0 "Требуемая [camp_purpose|E] — «[GetLaw('camp_purpose_dune_smuggler').GetName]»"
  camp_purpose_dune_smuggler_reason:0 "[camp_purpose|E] — «[GetLaw('camp_purpose_dune_smuggler').GetName]»: $VALUE|=+0$"
  camp_purpose_type_dune_smuggler:0 "отряд контрабандистов"

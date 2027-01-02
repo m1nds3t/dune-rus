@@ -8,7 +8,7 @@ SAND = "NOT = { location.county ?= { has_variable = dune_open_sand } }"
 HOUSE = "NOT = { has_variable = dune_is_house_title }"
 EXILE = "NOT = { has_character_flag = dune_cast_out }"
 
-# Exact anchors for 0.24.010. Stop on upstream drift rather than annotate a
+# Exact anchors for 0.24.163. Stop on upstream drift rather than annotate a
 # similarly named condition in an effect, AI check or another decision.
 RULES = {
     "decisions/zz_dune_prophecy_decisions": [
@@ -19,7 +19,7 @@ RULES = {
     "decisions/zz_dune_cast_out_decision": [
         (10, "dune_cast_out_return_open_trigger = yes", "return_open"),
     ],
-    "character_interactions/zz_dune_naib_challenge_interaction": [(32, EXILE, "not_exiled")],
+    "character_interactions/zz_dune_naib_challenge_interaction": [(33, EXILE, "not_exiled")],
     "character_interactions/zz_dune_support_candidacy_override": [(61, HOUSE, "not_house")],
     EP3 + "06_ep3_laamp_decisions": [(1554, SAND, "outside_sand"), (2879, SAND, "outside_sand")],
     EP3 + "zz_dune_suppress_flavour_decisions": [(51, SAND, "outside_sand")],
@@ -46,7 +46,7 @@ RULES = {
         (75, "NOT = { has_character_flag = dune_sanction_vote_suspended }", "may_vote"),
     ],
     "scripted_triggers/zz_dune_rank_petition_triggers": [
-        (26, "NOT = { has_character_flag = dune_elevation_recently_contributed }", "pledge_ready"),
+        (27, "NOT = { has_character_flag = dune_elevation_recently_contributed }", "pledge_ready"),
     ],
     "scripted_triggers/zz_dune_restore_triggers": [
         (52, "NOT = { has_variable = dune_is_tupile_hold }", "not_tupile"),

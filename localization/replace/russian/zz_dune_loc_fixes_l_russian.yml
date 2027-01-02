@@ -29,7 +29,7 @@
  dune_grow_ghola_decision_tooltip:0 "Запустите аксолотль-чаны, чтобы вырастить живое тело из клеток умершего."
  dune_grow_ghola_decision_confirm:0 "Запустить чаны"
  dune_review_breeding_program_decision_confirm:0 "Изучить записи"
- dune_petition_landsraad_restore_decision_confirm:0 "Подать прошение"
+ dune_petition_landsraad_restore_decision_confirm:0 "Отправить письмо"
  dune_debug_ruin_house_decision_confirm:0 "Продолжить"
  dune_debug_restore_house_decision_confirm:0 "Продолжить"
  dune_debug_contest_win_decision_confirm:0 "Продолжить"
