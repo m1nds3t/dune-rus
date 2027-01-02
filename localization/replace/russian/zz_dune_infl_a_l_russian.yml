@@ -3,4 +3,4 @@
  dune_infl_a_fief_t:0 "Победа в борьбе за феод"
  dune_infl_a_motion_desc:0 "Ландсраад принял ваше предложение. Ваш дом получил [GetPlayer.MakeScope.ScriptValue('dune_infl_a_motion_value')|0] ед. влияния."
  dune_infl_a_fief_desc:0 "За победу в состязании за феод [dune_won_planet.GetNameNoTierNoTooltip] ваш дом получил [GetPlayer.MakeScope.ScriptValue('dune_infl_a_fief_value')|0] ед. влияния."
- dune_infl_a_lodge_tt:0 "Если предложение примут, ваш дом получит [GetPlayer.MakeScope.ScriptValue('dune_infl_a_motion_value')|0] ед. влияния."
+ dune_infl_a_lodge_tt:0 "Если предложение примут, вы получите [GetPlayer.MakeScope.ScriptValue('dune_infl_a_motion_value')|0] ед. влияния."

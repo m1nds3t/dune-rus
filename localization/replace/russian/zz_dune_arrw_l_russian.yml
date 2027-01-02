@@ -1,0 +1,4 @@
+﻿l_russian:
+ dune_arrw_told_t:0 "У Арракиса новый владыка"
+ dune_arrw_told_d:0 "Дом [dune_arrw_winner.GetHouse.GetNameNoTooltip] получил Арракис, а с ним и все ваши владения на планете. Земли на других мирах остаются у вас."
+ dune_arrw_told_d_landless:0 "Дом [dune_arrw_winner.GetHouse.GetNameNoTooltip] получил Арракис, а с ним и все ваши владения на планете."

@@ -1,0 +1,10 @@
+﻿l_russian:
+ dune_gllg_invite_interaction_extra_icon:0 "#T Дюна · Поддержка#!\nПригласите этого правителя вступить в Лигу дворян."
+ dune_house_customizer_join_interaction_extra_icon:0 "#T Дюна · Просьба или переговоры#!\nПопросить принять вас в дом этого персонажа."
+ dune_la3_writ_interaction_extra_icon:0 "#T Дюна · Просьба или переговоры#!\nПопросить у правителя грамоту о службе."
+ dune_la3f_fief_interaction_extra_icon:0 "#T Дюна · Просьба или переговоры#!\nПопросить правителя пожаловать вам феод."
+ dune_la4_charter_interaction_extra_icon:0 "#T Дюна · Просьба или переговоры#!\nПопросить у правителя клиентскую хартию."
+ dune_pup_place_gh_interaction_extra_icon:0 "#T Дюна · Враждебное действие#!\nВнедрить агента при дворе правителя."
+ dune_pup_place_mh_interaction_extra_icon:0 "#T Дюна · Враждебное действие#!\nВнедрить агента при дворе правителя."
+ dune_pup_place_other_interaction_extra_icon:0 "#T Дюна · Враждебное действие#!\nВнедрить агента при дворе правителя."
+ dune_start_poison_scheme_interaction_extra_icon:0 "#T Дюна · Враждебное действие#!\nЗамыслить отравление этого персонажа."

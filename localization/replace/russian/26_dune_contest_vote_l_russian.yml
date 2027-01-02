@@ -1,7 +1,7 @@
 ﻿l_russian:
  dune_contest_vote.0001.t:0 "Голосование Ландсраада"
  dune_contest_vote.0001.intro:0 "Судья перемен выносит на рассмотрение Ландсраада вопрос о передаче феода [contest_planet.Custom('dune_planet_name_line')]. Кандидат — [dune_contest_nominee.GetName]. Получит ли этот претендент феод? Слово за домами и великими организациями.\n"
- dune_contest_vote.0001.forecast:0 "\n\nПо предварительным подсчётам, за — #Y [ROOT.Var('cv_for_v').GetValue|0]#!, против — #Y [ROOT.Var('cv_against_v').GetValue|0]#!. Для инвеституры достаточно простого большинства. Мы ещё не голосовали, а вес нашего голоса зависит от ранга дома.\n"
+ dune_contest_vote.0001.forecast:0 "\n\nПо предварительным подсчётам, за — #Y [ROOT.Var('cv_for_v').GetValue|0]#!, против — #Y [ROOT.Var('cv_against_v').GetValue|0]#!. Для инвеституры достаточно простого большинства. Мы ещё не голосовали. Вес нашего голоса зависит от ранга дома.\n\n#bold Кто поддерживает инвеституру#![ROOT.Var('dune_isen_w_house_for').GetValue|0] домов, [ROOT.Var('dune_isen_w_inst_for').GetValue|0] школ и орденов, население мира [ROOT.Var('dune_isen_w_people_for').GetValue|0][ROOT.Char.Custom('dune_isen_wit_word')].\n#bold Кто выступает против#![ROOT.Var('dune_isen_w_house_ag').GetValue|0] домов, [ROOT.Var('dune_isen_w_inst_ag').GetValue|0] школ и орденов[ROOT.Char.Custom('dune_isen_wit_ag_word')].\n#bold Позиция престола#! [ROOT.Char.Custom('dune_isen_emp_word')].\n"
  dune_contest_vote.0001.floor_head:0 "\n#Y Расстановка сил в зале#!"
  dune_contest_vote.0001.b_imperial_for:0 "Имперский блок поддерживает инвеституру."
  dune_contest_vote.0001.b_imperial_against:0 "Имперский блок выступает против."

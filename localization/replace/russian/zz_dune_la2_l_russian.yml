@@ -1,6 +1,6 @@
 ﻿l_russian:
  camp_purpose_dune_free_company:0 "Вольный отряд"
- camp_purpose_dune_free_company_effects:0 "Независимый отряд сам выбирает покровителей и договаривается об условиях службы.\n$EFFECT_LIST_BULLET$Получает золото, престиж и благосклонность за поручения Великих домов и организаций\n$EFFECT_LIST_BULLET$Чаще находит дипломатические и транспортные задания ([task_contracts|E])\n$EFFECT_LIST_BULLET$Может бесплатно сменить цель ($camp_purpose$), сохранив престиж"
+ camp_purpose_dune_free_company_effects:0 "Независимый отряд сам выбирает покровителей и договаривается об условиях службы.\n$EFFECT_LIST_BULLET$Получает золото, положение и благосклонность за поручения Великих домов и организаций\n$EFFECT_LIST_BULLET$Чаще находит дипломатические и транспортные задания ([task_contracts|E])\n$EFFECT_LIST_BULLET$Может бесплатно сменить цель ($camp_purpose$), сохранив положение"
  camp_purpose_dune_free_company_tt:0 "У вас должна быть выбрана цель «[GetLaw('camp_purpose_dune_free_company').GetName]» ([camp_purpose|E])"
  camp_purpose_dune_free_company_reason:0 "Выбрана цель «[GetLaw('camp_purpose_dune_free_company').GetName]» ([camp_purpose|E]): $VALUE|=+0$"
  camp_purpose_type_dune_free_company:0 "вольный отряд"

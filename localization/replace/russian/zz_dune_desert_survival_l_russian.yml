@@ -20,6 +20,6 @@
  dune_desert_survival.0001.skill_fremen:0 "\n#T Происхождение:#! пустыня закаляла вас с рождения."
  dune_desert_survival.0001.skill_none:0 "\n#Y Навыки:#! в пустыне вам остаётся полагаться лишь на снаряжение."
  dune_desert_survival.0001.numbers:0 "\n\n#T Выживание в пустыне:#! [ROOT.Char.MakeScope.GetVariable('surv_score').GetValue|0] из 100    #T Переход через открытые пески:#! [ROOT.Char.MakeScope.GetVariable('surv_cost').GetValue|0] ед. путевой воды"
- dune_desert_survival.0001.b:0 "Смоделировать переход через открытые пески. Потребуется путевая вода. Без подготовки переход вас изнурит."
+ dune_desert_survival.0001.b:0 "Отработать переход по открытым пескам. Расходуется путевая вода. Без подготовки переход дастся тяжело."
  dune_desert_crossing_burden:0 "Переход через пустыню"
  dune_desert_crossing_burden_desc:0 "Обезвоживание, перегрев и усталость после тяжёлого перехода. Чтобы облегчить путь, не хватило опыта."
